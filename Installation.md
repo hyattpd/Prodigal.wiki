@@ -6,7 +6,7 @@ Prodigal consists of only a single C binary which contains everything you need. 
 
 ### Installing on MacOSX
 
-You can either install on MacOSX using [homebrew](http://brew.sh) or follow the instructions for the [Generic Unix](#installing-on-linux) installation.
+You can either install on MacOSX using [homebrew](http://brew.sh) or follow the instructions for the [Generic Unix](#installing-on-generic-unix) installation.
 
 To install using homebrew, first install it.  If already installed, make sure you have the latest version.
 
