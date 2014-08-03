@@ -1,7 +1,7 @@
 Prodigal consists of only a single C binary which contains everything you need.  Prodigal runs from the command-line (i.e. terminal window in Linux or MacOSX, and at the DOS command line in Windows).  Binaries are provided with each release; however, you can also install the program other ways as described below.
 
 * [Installing on MacOSX](#installing-on-macosx)
-* [Installing on Generic Unix](#installing-on-linux)
+* [Installing on Generic Unix](#installing-on-generic-unix)
 * [Installing on Windows](#installing-on-windows)
 
 ### Installing on MacOSX
