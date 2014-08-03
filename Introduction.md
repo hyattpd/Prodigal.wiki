@@ -1,0 +1,24 @@
+[Prodigal](http://prodigal.ornl.gov) is a protein-coding gene prediction algorithm for bacterial and archaeal genomes.  The acronym stands for <b>PRO</b>karyotic <b>DY</b>namic Programming <b>G</b>enefinding <b>AL</b>gorithm.  [Dictionary.com](http://dictionary.reference.com/browse/prodigal?s=t) provides several definitions of the word "prodigal".  The one the authors wished to invoke is:
+
+> **3.** lavishly abundant; profuse: *nature's prodigal resources.*
+
+and not the more common religious context of the Prodigal Son (extravagance or wastefulness).
+
+## History
+
+Prodigal was developed jointly between Oak Ridge National Laboratory and the University of Tennessee-Knoxville in 2007 and [published in BMC Bioinformatics](http://www.biomedcentral.com/1471-2105/11/119) in 2010.  Since that time, it has gone on to become the most popular microbial gene prediction algorithm in the world.  As of August 2014, the publication had been cited more than 600 times.  It has been downloaded thousands of times and is in use in over 50 countries around the world.  NCBI includes Prodigal gene predictions at its ftp site for all bacterial and archaeal genomes.
+
+## What does Prodigal do?
+
+The following are key features of Prodigal:
+
+* **Predicts protein-coding genes**: Prodigal provides fast, accurate protein-coding gene predictions.
+* **Handles draft genomes and metagenomes**: Prodigal runs smoothly on finished genomes, draft genomes, and metagenomes.
+* **Runs quickly**: Prodigal analyzes the *E. coli K-12* genome in 10 seconds on a modern MacBook Pro.
+* **Handles gaps, scaffolds, and partial genes**: The user can specify how Prodigal should deal with gaps and has numerous options for allowing or forbidding genes to run into or span gaps.
+* **Translation initiation site prediction**: Prodigal is highly accurate at predicting the correct translation initiation site for genes, and can output information about every potential start site in the genome, including confidence score, RBS motif, and much more.
+* **Outputs summary statistics for the genome** ( *v3.0.0+* ): Prodigal outputs detailed summary statistics for each genome, including contig length, gene length, GC content, GC skew, RBS motifs used, and start and stop codon usage.
+
+## License
+
+Prodigal is open source and freely available under the [GPL](http://www.gnu.org/copyleft/gpl.html).
