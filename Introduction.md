@@ -2,7 +2,7 @@
 
 > **3.** lavishly abundant; profuse: *nature's prodigal resources.*
 
-and not the more common religious context of the Prodigal Son (extravagance or wastefulness).
+and not the more common religious context of the "Prodigal Son" (extravagance or wastefulness).
 
 ### History
 
