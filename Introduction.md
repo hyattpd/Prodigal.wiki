@@ -15,6 +15,7 @@ The following are key features of Prodigal:
 * **Predicts protein-coding genes**: Prodigal provides fast, accurate protein-coding gene predictions.
 * **Handles draft genomes and metagenomes**: Prodigal runs smoothly on finished genomes, draft genomes, and metagenomes.
 * **Runs quickly**: Prodigal analyzes the *E. coli K-12* genome in 10 seconds on a modern MacBook Pro.
+* **Runs unsupervised**: Prodigal is an unsupervised machine learning algorithm, and it does not need to be provided with any training data other than the genome of interest.  It automatically learns the properties of the genome, including genetic code ( *v3.0.0+* ), RBS motif usage, start codon usage, and coding statistics.
 * **Handles gaps, scaffolds, and partial genes**: The user can specify how Prodigal should deal with gaps and has numerous options for allowing or forbidding genes to run into or span gaps.
 * **Translation initiation site prediction**: Prodigal is highly accurate at predicting the correct translation initiation site for genes, and can output information about every potential start site in the genome, including confidence score, RBS motif, and much more.
 * **Outputs detailed summary statistics for each genome** ( *v3.0.0+* ): Prodigal outputs detailed summary statistics for each genome, including contig length, gene length, GC content, GC skew, RBS motifs used, and start and stop codon usage.
