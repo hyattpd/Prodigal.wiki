@@ -17,7 +17,14 @@ The following are key features of Prodigal:
 * **Runs quickly**: Prodigal analyzes the *E. coli K-12* genome in 10 seconds on a modern MacBook Pro.
 * **Handles gaps, scaffolds, and partial genes**: The user can specify how Prodigal should deal with gaps and has numerous options for allowing or forbidding genes to run into or span gaps.
 * **Translation initiation site prediction**: Prodigal is highly accurate at predicting the correct translation initiation site for genes, and can output information about every potential start site in the genome, including confidence score, RBS motif, and much more.
-* **Outputs summary statistics for the genome** ( *v3.0.0+* ): Prodigal outputs detailed summary statistics for each genome, including contig length, gene length, GC content, GC skew, RBS motifs used, and start and stop codon usage.
+* **Outputs detailed summary statistics for each genome** ( *v3.0.0+* ): Prodigal outputs detailed summary statistics for each genome, including contig length, gene length, GC content, GC skew, RBS motifs used, and start and stop codon usage.
+
+## What doesn't Prodigal do?
+
+* **Predict RNA genes**: For the time being, Prodigal does not predict RNA genes, although we haven't ruled out adding this capability in a future version.
+* **Handle genes with introns**: Genes with introns are rare enough that Prodigal doesn't bother trying to find them.
+* **Functionally annotate genes**: Prodigal does not provide functional annotations for the genes it predicts.
+* **Viral gene prediction**: Prodigal has not been tested by the authors on viruses, although it is likely the *anonymous* mode would work in such cases; however, Prodigal contains no special rules or routines to handle viral genomes.
 
 ## License
 
