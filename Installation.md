@@ -13,54 +13,6 @@ This will install the *prodigal* binary in */usr/local/bin*.  If you wish to put
 ```bash
 $ make install INSTALLDIR=/where/i/want/prodigal/
 ```
-* x
-* x
-* cx
-* x
-* x
-* x
-* x
-* x
-* cx
-* x
-* x
-* x
-* x
-* x
-* cx
-* x
-* x
-* x
-* x
-* x
-* cx
-* x
-* x
-* x
-* x
-* x
-* cx
-* x
-* x
-* x
-* x
-* x
-* cx
-* x
-* x
-* x
-* x
-* x
-* cx
-* x
-* x
-* x
-* x
-* x
-* cx
-* x
-* x
-* x
 
 ### Compiling on Windows
 
