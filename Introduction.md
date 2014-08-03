@@ -27,10 +27,10 @@ The following are key features of Prodigal:
 * **Functionally annotate genes**: Prodigal does not provide functional annotations for the genes it predicts.
 * **Viral gene prediction**: Prodigal has not been tested by the authors on viruses, although it is likely the *anonymous* mode would work in such cases; however, Prodigal contains no special rules or routines to handle viral genomes.
 
-### *Prodigal 2.x*
+#### *Prodigal 2.x*
 
 Older versions of Prodigal do not contain special rules for handling gaps and scaffolds, do not automatically distinguish between genetic codes 11 and 4, and do not provide summary statistics for each genome.
 
-### License
+#### License
 
 Prodigal is open source and freely available under the [GPL](http://www.gnu.org/copyleft/gpl.html).
