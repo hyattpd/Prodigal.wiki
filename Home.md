@@ -18,5 +18,5 @@ Welcome to the Prodigal wiki.  Here you will find plenty of information to get y
   * [The Starts File](https://www.github.com/hyattpd/prodigal/wiki/Basic Gene Prediction#Starts File)
 * [Next Steps](https://www.github.com/hyattpd/prodigal/wiki/Next Steps)
   * [Complete Annotation Options](https://www.github.com/hyattpd/prodigal/wiki/Next Steps#Complete Annotation Options)
-  * [Visualization Options](https://www.github.com/hyattpd/prodigal/wiki/Parameters#Visualization Options
+  * [Visualization Options](https://www.github.com/hyattpd/prodigal/wiki/Parameters#Visualization Options)
 * [3.0 Development Roadmap](https://www.github.com/hyattpd/prodigal/wiki/Prodigal3)
