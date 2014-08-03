@@ -1,6 +1,6 @@
 Prodigal consists of only a single binary which contains everything you need.  Prodigal runs from the command-line (i.e. terminal window in Linux or MacOSX, and at the DOS command line in Windows).
 
-### Installing from source using make
+<a name="sourceinstall">### Installing from source using make</a>
 
 After you have uncompressed the source code, **cd** into the directory and do:
 
