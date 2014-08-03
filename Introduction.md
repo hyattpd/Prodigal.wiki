@@ -4,11 +4,11 @@
 
 and not the more common religious context of the Prodigal Son (extravagance or wastefulness).
 
-## History
+### History
 
 Prodigal was developed jointly between [Oak Ridge National Laboratory](http://ornl.gov) and the [University of Tennessee-Knoxville](http://www.utk.edu) in 2007 under the auspices of the [Department of Energy Joint Genome Institute](http://jgi.doe.gov).  The first paper was [published in BMC Bioinformatics](http://www.biomedcentral.com/1471-2105/11/119) in 2010.  Since that time, Prodigal has gone on to become the most popular microbial gene prediction algorithm in the world.  As of August 2014, the publication had been cited more than 600 times.  It has been downloaded thousands of times and is in use in over 50 countries around the world.  The [National Center for Biotechnology Information](http://www.ncbi.nlm.nih.gov) includes Prodigal gene predictions at its ftp site for all bacterial and archaeal genomes.
 
-## What does Prodigal do?
+### What does Prodigal do?
 
 The following are key features of Prodigal:
 
@@ -19,13 +19,13 @@ The following are key features of Prodigal:
 * **Translation initiation site prediction**: Prodigal is highly accurate at predicting the correct translation initiation site for genes, and can output information about every potential start site in the genome, including confidence score, RBS motif, and much more.
 * **Outputs detailed summary statistics for each genome** ( *v3.0.0+* ): Prodigal outputs detailed summary statistics for each genome, including contig length, gene length, GC content, GC skew, RBS motifs used, and start and stop codon usage.
 
-## What doesn't Prodigal do?
+### What doesn't Prodigal do?
 
 * **Predict RNA genes**: For the time being, Prodigal does not predict RNA genes, although we haven't ruled out adding this capability in a future version.
 * **Handle genes with introns**: Genes with introns are rare enough that Prodigal doesn't bother trying to find them.
 * **Functionally annotate genes**: Prodigal does not provide functional annotations for the genes it predicts.
 * **Viral gene prediction**: Prodigal has not been tested by the authors on viruses, although it is likely the *anonymous* mode would work in such cases; however, Prodigal contains no special rules or routines to handle viral genomes.
 
-## License
+### License
 
 Prodigal is open source and freely available under the [GPL](http://www.gnu.org/copyleft/gpl.html).
