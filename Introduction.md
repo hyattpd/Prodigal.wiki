@@ -6,7 +6,7 @@ and not the more common religious context of the Prodigal Son (extravagance or w
 
 ### History
 
-Prodigal was developed jointly between [Oak Ridge National Laboratory](http://ornl.gov) and the [University of Tennessee-Knoxville](http://www.utk.edu) in 2007 under the auspices of the [Department of Energy Joint Genome Institute](http://jgi.doe.gov).  The first paper was [published in BMC Bioinformatics](http://www.biomedcentral.com/1471-2105/11/119) in 2010.  Since that time, Prodigal has gone on to become the most popular microbial gene prediction algorithm in the world.  As of August 2014, the publication had been cited more than 600 times.  It has been downloaded thousands of times and is in use in over 50 countries around the world.  The [National Center for Biotechnology Information](http://www.ncbi.nlm.nih.gov) includes Prodigal gene predictions at its ftp site for all bacterial and archaeal genomes.
+Prodigal was developed jointly between [Oak Ridge National Laboratory](http://ornl.gov) and the [University of Tennessee-Knoxville](http://www.utk.edu) in 2007 under the auspices of the [Department of Energy Joint Genome Institute](http://jgi.doe.gov).  The first paper was [published in BMC Bioinformatics](http://www.biomedcentral.com/1471-2105/11/119) in 2010.  Since that time, Prodigal has gone on to become one of the most popular microbial gene prediction algorithm in the world.  As of August 2014, the publication had been cited more than 600 times.  It has been downloaded thousands of times and is in use in over 50 countries around the world.  The [National Center for Biotechnology Information](http://www.ncbi.nlm.nih.gov) includes Prodigal gene predictions at its ftp site for all bacterial and archaeal genomes.
 
 ### What does Prodigal do?
 
