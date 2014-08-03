@@ -12,7 +12,7 @@ Prodigal was developed jointly between [Oak Ridge National Laboratory](http://or
 
 The following are key features of Prodigal:
 
-* **Predicts protein-coding genes**: Prodigal provides fast, accurate protein-coding gene predictions.
+* **Predicts protein-coding genes**: Prodigal provides fast, accurate protein-coding gene predictions in GFF, Genbank, or Sequin table format.
 * **Handles draft genomes and metagenomes**: Prodigal runs smoothly on finished genomes, draft genomes, and metagenomes.
 * **Runs quickly**: Prodigal analyzes the *E. coli K-12* genome in 10 seconds on a modern MacBook Pro.
 * **Runs unsupervised**: Prodigal is an unsupervised machine learning algorithm.  It does not need to be provided with any training data, and instead automatically learns the properties of the genome from the sequence itself, including genetic code ( *v3.0.0+* ), RBS motif usage, start codon usage, and coding statistics.
