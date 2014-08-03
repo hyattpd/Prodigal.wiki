@@ -1,4 +1,4 @@
-Welcome to the Prodigal wiki!  Here you will find plenty of information to get you started predicting genes in your favorite bacteria!
+Welcome to the Prodigal wiki.  Here you will find plenty of information to get you started predicting genes in your favorite bacteria.
 
 * [What is Prodigal?](https://www.github.com/hyattpd/prodigal/wiki/Introduction)
 * [Installing Prodigal](https://www.github.com/hyattpd/prodigal/wiki/Installation)
@@ -6,7 +6,12 @@ Welcome to the Prodigal wiki!  Here you will find plenty of information to get y
   * [High Quality Genomes](https://www.github.com/hyattpd/prodigal/wiki/Basic Gene Prediction#HighQuality)
   * [Draft Genomes](https://www.github.com/hyattpd/prodigal/wiki/Basic Gene Prediction#Draft)
   * [Metagenomes](https://www.github.com/hyattpd/prodigal/wiki/Basic Gene Prediction#Metagenomes)
-
-
-
-
+* [Using Training Files](https://www.github.com/hyattpd/prodigal/wiki/TrainingFiles)
+  * [When Do I Need a Training File?](https://www.github.com/hyattpd/prodigal/wiki/TrainingFiles#When)
+  * [How Do I Use Training Files?](https://www.github.com/hyattpd/prodigal/wiki/TrainingFiles#How)
+* [Gap Handling Explained](https://www.github.com/hyattpd/prodigal/wiki/GapHandling)
+* [Understanding the Prodigal Output](https://www.github.com/hyattpd/prodigal/wiki/Prodigal Output)
+  * [Gene Coordinates File](https://www.github.com/hyattpd/prodigal/wiki/Prodigal Output#Gene Coordinates)
+  * [The Summary File](https://www.github.com/hyattpd/prodigal/wiki/Prodigal Output#Summary File)
+  * [The Starts File](https://www.github.com/hyattpd/prodigal/wiki/Basic Gene Prediction#Starts File)
+* [3.0 Development Roadmap](https://www.github.com/hyattpd/prodigal/wiki/Prodigal3)
