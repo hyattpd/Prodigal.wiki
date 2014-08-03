@@ -1,4 +1,4 @@
-Prodigal consists of only a single binary which contains everything you need.  Prodigal runs from the command-line (i.e. terminal window in Linux or MacOSX, and at the DOS command line in Windows).
+Prodigal consists of only a single C binary which contains everything you need.  Prodigal runs from the command-line (i.e. terminal window in Linux or MacOSX, and at the DOS command line in Windows).
 
 * [Installing from source using make](#installing-from-source-using-make)
 * [Compiling on Windows](#compiling-on-windows)
