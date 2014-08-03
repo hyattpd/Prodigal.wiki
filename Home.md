@@ -1,4 +1,4 @@
-Welcome to the Prodigal wiki.  Here you will find plenty of information to get you started predicting genes in your favorite bacteria.
+Welcome to the Prodigal wiki.  Here you will find plenty of information to get you started predicting genes in your favorite bacteria.  This wiki reflects the options and behavior of the coming version, **Prodigal 3.0.0**.  If you are using a 2.x release, you should look for the "Prodigal 2.x" links in each page.
 
 * [What is Prodigal?](https://www.github.com/hyattpd/prodigal/wiki/Introduction)
 * [Installing Prodigal](https://www.github.com/hyattpd/prodigal/wiki/Installation)
