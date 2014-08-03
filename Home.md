@@ -1,4 +1,4 @@
-** This wiki is currently being written and information in it may not yet be accurate. **
+**This wiki is currently being written and information in it may not yet be accurate.**
 
 Welcome to the Prodigal wiki.  Here you will find plenty of information to get you started predicting genes in your favorite bacteria.  This wiki was created well after the release of Prodigal 2, and has been written to reflect the options and behavior of the coming version, **Prodigal 3.0.0**.  If you are using a 2.x release, you should look for the **Prodigal 2.x** tags in each page; these sections provide the correct information for the older version.
 
