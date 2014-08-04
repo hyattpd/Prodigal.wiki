@@ -23,6 +23,7 @@ Prodigal was developed jointly between [Oak Ridge National Laboratory](http://or
 * **Predict RNA genes**: For the time being, Prodigal does not predict RNA genes, although we haven't ruled out adding this capability in a future version.
 * **Handle genes with introns**: Genes with introns are rare enough that Prodigal doesn't bother trying to find them.
 * **Functionally annotate genes**: Prodigal does not provide functional annotations for the genes it predicts.
+* **Deal with frame shifts**: Prodigal does not contain any logic to handle insertions or deletions.  These types of sequencing errors will have a deleterious effect on Prodigal's gene predictions.
 * **Viral gene prediction**: Prodigal has not been tested by the authors on viruses, although it is likely the *anonymous* mode would work in such cases; however, Prodigal contains no special rules or routines to handle viral genomes.
 
 #### *Prodigal 2.x*
