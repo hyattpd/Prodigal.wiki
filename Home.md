@@ -1,6 +1,6 @@
 **This wiki is currently being written and information in it may not yet be accurate.**
 
-Welcome to the Prodigal wiki.  Here you will find plenty of information to get you started predicting genes in your favorite bug.  This wiki was created well after the release of Prodigal 2, and has been written to reflect the options and behavior of the coming version, **Prodigal 3.0.0**.  If you are using a 2.x release, you should look for the **Prodigal 2.x** tags in each page; these sections provide the correct information for the older version.
+Welcome to the Prodigal wiki.  Here you will find plenty of information to get you started predicting genes in your favorite bug.  This wiki has been written to reflect the options and behavior of the coming version, **Prodigal 3.0.0**.  If you are using a 2.x release, you should look for the **Prodigal 2.x** tags in each page; these sections provide the correct information for the older version.
 
 * [What is Prodigal?](https://www.github.com/hyattpd/prodigal/wiki/Introduction)
 * [Installing Prodigal](https://www.github.com/hyattpd/prodigal/wiki/Installation)
