@@ -6,7 +6,7 @@ Prodigal consists of a single C binary which contains everything you need.  Prod
 
 ### Installing on Mac OS X
 
-You can install on Mac OS X using [homebrew](http://brew.sh) or follow the instructions for the [Generic Unix](#installing-on-generic-unix) installation.
+You can install on Mac OS X using [homebrew](http://brew.sh) or follow the instructions for the [Generic Unix](#installing-on-generic-unix) installation.  To use the generic instructions, you will need to have [XCode](https://developer.apple.com/xcode/) installed, which provides access to **gcc** and **make**.
 
 To install using homebrew, first install homebrew.  If already installed, make sure you have the latest version.
 
