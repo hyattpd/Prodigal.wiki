@@ -1,4 +1,4 @@
-Prodigal consists of only a single C binary which contains everything you need.  Prodigal runs from the command-line (i.e. terminal window in Linux or MacOSX, and at the DOS command line in Windows).  Binaries are provided with each release; however, you can also install the program other ways as described below.
+Prodigal consists of a single C binary which contains everything you need.  Prodigal runs from the command-line (i.e. terminal window in Linux or MacOSX, or at the DOS command line in Windows).  Binaries are provided with each release; however, you can also install the program other ways as described below.
 
 * [Installing on Mac OS X](#installing-on-mac-os-x)
 * [Installing on Generic Unix](#installing-on-generic-unix)
@@ -6,9 +6,9 @@ Prodigal consists of only a single C binary which contains everything you need. 
 
 ### Installing on Mac OS X
 
-You can either install on Mac OS X using [homebrew](http://brew.sh) or follow the instructions for the [Generic Unix](#installing-on-generic-unix) installation.
+You can install on Mac OS X using [homebrew](http://brew.sh) or follow the instructions for the [Generic Unix](#installing-on-generic-unix) installation.
 
-To install using homebrew, first install it.  If already installed, make sure you have the latest version.
+To install using homebrew, first install homebrew.  If already installed, make sure you have the latest version.
 
 ```bash
 $ brew update
