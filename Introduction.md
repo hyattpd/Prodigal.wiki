@@ -2,7 +2,7 @@
 
 > **3.** lavishly abundant; profuse: *nature's prodigal resources.*
 
-and not the more negative connotation of wastefulness =)
+and not the more common meanings (such as wastefulness, or the "Prodigal Son").
 
 ### History
 
