@@ -15,7 +15,13 @@ Provided the above conditions are met, Prodigal can be run with its default opti
 $ prodigal -i my.genome.fna -o gene.coords.gbk -a protein.translations.faa
 ```
 
-The *-i* option specifies the input file, *-o* specifies the output file (gene coordinates), and the *-a* option specifies where to write the protein translations.
+The *-i* option specifies the input file, the *-o* option specifies the output file (gene coordinates), and the *-a* option specifies where to write the protein translations.
+
+By default, Prodigal reads from stdin and writes to stdout, so the following also works:
+
+```bash
+$ prodigal -a protein.translations.faa < my.genome.fna > gene.coords.gbk
+```
 
 **TIP**: You should never run Prodigal this way on a FASTA file containing sequences from more than a single genome (unless they are closely related, such as all *E. coli*s.  Prodigal expects to learn the properties of a single genome (or set of closely related genomes), and it will become horribly confused if asked to train on a data set containing multiple genomes with differing properties.
  
