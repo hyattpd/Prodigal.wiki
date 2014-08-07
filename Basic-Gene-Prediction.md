@@ -1,6 +1,6 @@
 Prodigal provides support for two major types of gene prediction.
 
-* *Trained*, in which Prodigal takes the sequence you provide it, studies it, learns its properties, and then predicts genes based on those properties.
+* *Normal*, in which Prodigal takes the sequence you provide it, studies it, learns its properties, and then predicts genes based on those properties.
 * *Anonymous*, in which Prodigal applies pre-calculated training files to the provided input sequence and predicts genes based on the best results.
 
 Which of these two methods is right for your sequence depends on what type of data set you are analyzing.  Below we provide a guide to help you choose the correct way to run Prodigal for the most common types of input.
@@ -14,6 +14,8 @@ Provided the above conditions are met, Prodigal can be run with its default opti
 ```bash
 $ prodigal -i my.genome.fna -o gene.coords.gbk -a protein.translations.faa
 ```
+
+The *-i* option specifies the input file, *-o* specifies the output file (gene coordinates), and the *-a* option specifies where to write the protein translations.
 
 **TIP**: You should never run Prodigal this way on a FASTA file containing sequences from more than a single genome (unless they are closely related, such as all *E. coli*s.  Prodigal expects to learn the properties of a single genome (or set of closely related genomes), and it will become horribly confused if asked to train on a data set containing multiple genomes with differing properties.
  
