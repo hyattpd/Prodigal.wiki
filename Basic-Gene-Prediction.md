@@ -7,7 +7,6 @@ Which of these two methods is right for your sequence depends on what type of da
 
 ### High Quality Genomes
 
-
 We define a high quality genome to be any bacterial or archaeal genome with a substantial number of bases (500,000+bp) contained in a small number of contigs.  Ideally, there should be at least one contig of 100,000bp or greater, which should prove sufficient for Prodigal to predict the 3' ends of genes correctly.  500,000bp of sequence is ideal to predict the start sites accurately.
 
 Provided the above conditions are met, Prodigal can be run with its default options.
@@ -16,7 +15,7 @@ Provided the above conditions are met, Prodigal can be run with its default opti
 $ prodigal -i my.genome.fna -o gene.coords.gbk -a protein.translations.faa
 ```
 
-
+**TIP**: You should never run Prodigal this way on a FASTA file containing sequences from unrelated genomes.  Prodigal expects to learn the properties of a single genome (or set of closely related genomes), and it will become horribly confused if asked to train on a data set containing genomes with differing properties.
  
 ### Draft Genomes
 
