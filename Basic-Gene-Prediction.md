@@ -23,6 +23,8 @@ By default, Prodigal reads from stdin and writes to stdout, so the following als
 $ prodigal -a protein.translations.faa < my.genome.fna > gene.coords.gbk
 ```
 
+Even if the genome is in mostly small contigs, provided the average contig length is 5000bp or greater, and you have 500,000bp+ total sequence, Prodigal should work fine with default parameters.
+
 **TIP**: You should never run Prodigal this way on a FASTA file containing sequences from more than a single genome (unless they are closely related, such as all *E.* *colis*.  Prodigal expects to learn the properties of a single genome (or set of closely related genomes), and it will become horribly confused if asked to train on a data set containing multiple genomes with differing properties.
  
 ### Draft Genomes
