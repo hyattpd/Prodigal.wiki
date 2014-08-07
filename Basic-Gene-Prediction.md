@@ -15,7 +15,7 @@ Provided the above conditions are met, Prodigal can be run with its default opti
 $ prodigal -i my.genome.fna -o gene.coords.gbk -a protein.translations.faa
 ```
 
-**TIP**: You should never run Prodigal this way on a FASTA file containing sequences from unrelated genomes.  Prodigal expects to learn the properties of a single genome (or set of closely related genomes), and it will become horribly confused if asked to train on a data set containing genomes with differing properties.
+**TIP**: You should never run Prodigal this way on a FASTA file containing sequences from more than a single genome (unless they are closely related, such as all *E. coli*s.  Prodigal expects to learn the properties of a single genome (or set of closely related genomes), and it will become horribly confused if asked to train on a data set containing multiple genomes with differing properties.
  
 ### Draft Genomes
 
