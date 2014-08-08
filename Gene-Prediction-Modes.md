@@ -73,7 +73,7 @@ To run Prodigal in anonymous mode, just add a '*-p* *anon*' option to the comman
 $ prodigal -i metagenome.fna -o coords.gbk -a proteins.faa -p anon
 ```
 
-**Prodigal 2.x**: In older versions of Prodigal, this mode was known as *metagenomic* mode, and was invoked using the *-p meta* option.  Prodigal 3.x will continue to support this syntax, although *-p meta* is considered deprecated.  We chose to rename this mode to anonymous mode since this more accurately describes its function, which is not solely limited to metagenomic sequences.
+_**Prodigal 2.x**_: In older versions of Prodigal, this mode was known as *metagenomic* mode, and was invoked using the *-p meta* option.  Prodigal 3.x will continue to support this syntax, although *-p meta* is considered deprecated.  We chose to rename this mode to anonymous mode since this more accurately describes its function, which is not solely limited to metagenomic sequences.
 
 #### Training Mode
 
