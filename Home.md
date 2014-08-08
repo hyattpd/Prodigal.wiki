@@ -18,7 +18,6 @@ Welcome to the Prodigal wiki.  Here you will find plenty of information to get y
   * [Alternate Genetic Codes](https://www.github.com/hyattpd/prodigal/wiki/Advice-by-Input-Type#alternate-genetic-codes)
   * [Organisms with Gene Decay](https://www.github.com/hyattpd/prodigal/wiki/Advice-by-Input-Type#organisms-with-gene-decay)
   * [Plasmids, Viruses, and Other Short Sequences](https://www.github.com/hyattpd/prodigal/wiki/Advice-by-Input-Type#plasmids-viruses,-and-other-short-sequences)
-  * [Viruses](https://www.github.com/hyattpd/prodigal/wiki/Advice-by-Input-Type#viruses)
 * [Understanding the Prodigal Output](https://www.github.com/hyattpd/prodigal/wiki/Prodigal Output)
   * [Gene Coordinates File](https://www.github.com/hyattpd/prodigal/wiki/Prodigal Output#Gene Coordinates)
   * [The Summary File](https://www.github.com/hyattpd/prodigal/wiki/Prodigal Output#Summary File)
