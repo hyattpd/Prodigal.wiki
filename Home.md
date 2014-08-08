@@ -17,7 +17,7 @@ Welcome to the Prodigal wiki.  Here you will find plenty of information to get y
   * [Metagenomes](https://www.github.com/hyattpd/prodigal/wiki/Advice-by-Input-Type#metagenomes)
   * [Alternate Genetic Codes](https://www.github.com/hyattpd/prodigal/wiki/Advice-by-Input-Type#alternate-genetic-codes)
   * [Organisms with Gene Decay](https://www.github.com/hyattpd/prodigal/wiki/Advice-by-Input-Type#organisms-with-gene-decay)
-  * [Plasmids]((https://www.github.com/hyattpd/prodigal/wiki/Advice-by-Input-Type#plasmids)
+  * [Plasmids](https://www.github.com/hyattpd/prodigal/wiki/Advice-by-Input-Type#plasmids)
   * [Viruses](https://www.github.com/hyattpd/prodigal/wiki/Advice-by-Input-Type#viruses)
 * [Understanding the Prodigal Output](https://www.github.com/hyattpd/prodigal/wiki/Prodigal Output)
   * [Gene Coordinates File](https://www.github.com/hyattpd/prodigal/wiki/Prodigal Output#Gene Coordinates)
