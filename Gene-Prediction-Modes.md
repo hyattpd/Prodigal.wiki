@@ -9,7 +9,7 @@ Which of these two methods is right for your sequence depends on what type of da
 **Anonymous mode** should be used on metagenomes, low quality draft genomes, small viruses, and small plasmids.  **Training mode**, a third option, works like normal mode, but outputs a training file which can be used for later analysis.  This is useful primarily for when you wish to train on a different sequence than the one you wish to analyze.
 
 A summary from the Prodigal help description:
-```bash
+```
   -p, --mode:           Specify mode (normal, train, or anon).
                           normal:   Single genome, any number of
                                     sequences.  (Default)
@@ -24,6 +24,8 @@ A summary from the Prodigal help description:
                           meta:     (Deprecated) Same as anon.
                           single:   (Deprecated) Same as normal.
 ```
+
+The modes are explained in more detail below.
 
 #### Normal Mode
 
@@ -44,7 +46,7 @@ $ prodigal < my.genome.fna > gene.coords.gbk
 ```
 
 The following options specify input and output files for Prodigal:
-```bash
+```
 Input/Output Parameters
 
   -i, --input_file:     Specify input file (default stdin).
@@ -75,22 +77,24 @@ $ prodigal -i metagenome.fna -o coords.gbk -a proteins.faa -p anon
 
 #### Training Mode
 
-Prodigal also has a *training* mode, which can write a training data file for later use.  In most cases, this mode will not be necessary, but we cover when training files can be useful in [Using Training Files?](https://www.github.com/hyattpd/Prodigal/wiki/Using-Training-Files).
+Prodigal also has a *training* mode, which can write a training data file for later use.  The primary reason to use this mode is if you wish to train on one input sequence, then analyze on another.  To train on *genome 1* and run on *genome 2*, for example, one would do:
 
-### Advice by Type of Input Sequence
+```bash
+$ prodigal -i genome1.fna -p train -t genome1.trn
+```
 
-Below we give some additional tips based on what type of data you are analyzing.
+This writes a training data file to *genome1.trn*, as specified by the *-t* option.
 
-#### Finished Genomes
- 
-#### Draft Genomes
+```
+  -t, --training_file:  Specify the training file location.  In
+                        train mode, writes the training file.
+                        In normal mode, reads the training file.
+```
 
-#### Metagenomes
+To read in the *genome 1* training file and use it to analyze *genome 2*, one would do:
 
-#### Plasmids
+```bash
+$ prodigal -i genome2.fna -t genome1.trn -o genome2.genes -a genome2.proteins
+```
 
-#### Viruses
-
-#### Multiple Genomes in One File
-
-You should never run Prodigal in normal mode on a FASTA file containing sequences from more than a single genome (unless they are closely related, such as all *E.* *colis*).  Prodigal expects to learn the properties of a single genome (or set of closely related genomes), and it will become horribly confused if asked to train on a data set containing multiple genomes with differing properties.  Either separate out the genomes (if known), or run in anonymous mode (if it's a metagenome, or if you don't know where the sequences come from).
+_**Prodigal 2.x**_: Previous versions of Prodigal did not explicitly have a training mode.  Training was invoked by simply calling the *-t* option with a file that did not already exist.  Analyzing using a training file worked as above; if the file specified by *-t* exists, Prodigal 2.x reads and uses it.  This was deemed clunky and confusing, and so we made the user explicitly specify training mode in newer versions.
