@@ -48,4 +48,4 @@ to compile the executable in the current directory and then move it wherever you
 
 The Windows binary should be the easiest option (available with each release).
 
-If you do need to compile on Windows, though, you should use either [Cygwin](https://www.cygwin.com/) or [MinGW](http://www.mingw.org/).  Once you have a terminal window with the basic commands like **make**, **install**, and **gcc**, follow the directions for [Installing on Generic Unix](#installing-on-generic-unix)
+If you do need to compile on Windows, though, you should use either [Cygwin](https://www.cygwin.com/) or [MinGW](http://www.mingw.org/).  Once you have a terminal window with the basic commands like **make**, **install**, and **gcc**, follow the directions for [Installing on Generic Unix](#installing-on-generic-unix).
