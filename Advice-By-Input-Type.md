@@ -1,5 +1,7 @@
 #### Finished Genomes
 
+We define a *finished genome* to be a genome where each chromosome or plasmid is in one contig, and there are no runs of N's (gaps).
+
 Finished genomes should be run in [Normal Mode](https://www.github.com/hyattpd/Prodigal/wiki/Gene-Prediction-Modes#normal-mode).
 
 For genomes where you are sure the first and last bases of the sequence(s) do not fall inside a gene, you should consider the *-c* option.
