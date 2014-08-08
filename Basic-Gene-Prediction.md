@@ -50,15 +50,25 @@ The various output options and formats are explained in more detail in [Understa
 
 #### Anonymous Mode
 
-To run Prodigal in anonymous mode, just add a '*-p* *anon*' option to the command line.
+To run Prodigal in anonymous mode, just add a '*-p* *anon*' option to the command line, i.e.
+
+```bash
+$ prodigal -i my.genome.fna -o gene.coords.gbk -a protein.translations.faa -p anon
+```
+
+**Prodigal 2.x**: In older versions of Prodigal, this mode was known as *metagenomic* mode, and was invoked using the *-p meta* option.  Prodigal 3.x will continue to support this syntax, although *-p meta* is considered deprecated.  We chose to rename this mode to anonymous mode since this more accurately describes its function, which is not solely limited to metagenomic sequences.
 
 #### Training Mode
 
 Prodigal also has a *training* mode, which can write a training data file for later use.  In most cases, this mode will not be necessary, but we cover when training files can be useful in [Using Training Files?]((https://www.github.com/hyattpd/Prodigal/wiki/Using-Training-Files).
 
+### Advice by Type of Input Sequence
+
+Below we give some additional tips based on what type of data you are analyzing.
+
 #### Multiple Genomes in One File
 
-You should never run Prodigal in normal mode on a FASTA file containing sequences from more than a single genome (unless they are closely related, such as all *E.* *colis*.  Prodigal expects to learn the properties of a single genome (or set of closely related genomes), and it will become horribly confused if asked to train on a data set containing multiple genomes with differing properties.  Either separate out the genomes (if known), or run in anonymous mode (if you don't know where the sequences come from).
+You should never run Prodigal in normal mode on a FASTA file containing sequences from more than a single genome (unless they are closely related, such as all *E.* *colis*).  Prodigal expects to learn the properties of a single genome (or set of closely related genomes), and it will become horribly confused if asked to train on a data set containing multiple genomes with differing properties.  Either separate out the genomes (if known), or run in anonymous mode (if it's a metagenome, or if you don't know where the sequences come from).
  
 ### Draft Genomes
 
