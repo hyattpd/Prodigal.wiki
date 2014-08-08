@@ -54,7 +54,8 @@ To run Prodigal in anonymous mode, just add a '*-p* *anon*' option to the comman
 
 #### Training Mode
 
-Prodigal also has a *training* mode, which can write a training data file for later use.  In most cases, this mode will not be necessary, but we cover when training files can be useful in [When Should I Use Training Files?]((https://www.github.com/hyattpd/Prodigal/wiki/).
+Prodigal also has a *training* mode, which can write a training data file for later use.  In most cases, this mode will not be necessary, but we cover when training files can be useful in [Using Training Files?]((https://www.github.com/hyattpd/Prodigal/wiki/Using-Training-Files).
+
 #### Multiple Genomes in One File
 
 You should never run Prodigal in normal mode on a FASTA file containing sequences from more than a single genome (unless they are closely related, such as all *E.* *colis*.  Prodigal expects to learn the properties of a single genome (or set of closely related genomes), and it will become horribly confused if asked to train on a data set containing multiple genomes with differing properties.  Either separate out the genomes (if known), or run in anonymous mode (if you don't know where the sequences come from).
