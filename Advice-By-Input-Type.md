@@ -31,6 +31,10 @@ Prodigal can handle gaps (defined as two or more consecutive codons of completel
                           2:    Do not treat N's as gaps.
 ```
 
+In some rare cases, where you are certain you have the exactly correct number of N's in the gap (so as to preserve reading frame), you might choose the *-e 2* option, which would allow Prodigal to build gene models that span the gap.  You might also use this option if your sequence is low quality and contains many short runs of N's that are not meant to be treated as gaps.
+
+_**Prodigal 2.x**_:  Older versions of Prodigal do not contain gap handling (except for the *-m* option, which acts like *-e 1* above.
+
 #### Metagenomes
 
 #### Alternate Genetic Codes
