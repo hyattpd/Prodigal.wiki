@@ -1,3 +1,5 @@
+### Gene Prediction Modes
+
 Prodigal provides support for two major types of gene prediction.
 
 * *Normal*, in which Prodigal takes the sequence you provide it, studies it, learns its properties, and then predicts genes based on those properties.
@@ -7,6 +9,8 @@ Which of these two methods is right for your sequence depends on what type of da
 
 **Normal mode** should be used on finished genomes, reasonable quality draft genomes, and big viruses.
 **Anonymous mode** should be used on metagenomes, low quality draft genomes, small viruses, and small plasmids.
+
+#### Normal Mode
 
 To run Prodigal in *normal mode* on a multiple FASTA input sequence, do:
 
@@ -42,6 +46,15 @@ Input/Output Parameters
   -q, --quiet:          Run quietly (suppress logging output).
 ```
 
+The various output options and formats are explained in more detail in [Understanding the Prodigal Output](https://www.github.com/hyattpd/Prodigal/wiki/Understanding-the-Prodigal-Output).
+
+#### Anonymous Mode
+
+To run Prodigal in anonymous mode, just add a '*-p* *anon*' option to the command line.
+
+#### Training Mode
+
+Prodigal also has a *training* mode, which can write a training data file for later use.  In most cases, this mode will not be necessary, but we cover when training files can be useful in [When Should I Use Training Files?]((https://www.github.com/hyattpd/Prodigal/wiki/).
 #### Multiple Genomes in One File
 
 You should never run Prodigal in normal mode on a FASTA file containing sequences from more than a single genome (unless they are closely related, such as all *E.* *colis*.  Prodigal expects to learn the properties of a single genome (or set of closely related genomes), and it will become horribly confused if asked to train on a data set containing multiple genomes with differing properties.  Either separate out the genomes (if known), or run in anonymous mode (if you don't know where the sequences come from).
