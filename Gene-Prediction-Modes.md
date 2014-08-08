@@ -29,17 +29,17 @@ The modes are explained in more detail below.
 
 #### Normal Mode
 
-To run Prodigal in *normal mode* on a multiple FASTA input sequence, do:
+To run Prodigal in *normal mode* on a single or multiple FASTA input sequence, do:
 
 ```bash
 $ prodigal -i my.genome.fna -o gene.coords.gbk -a protein.translations.faa
 ```
 
-The *-i* option specifies the input file, which can be either multiple FASTA, Genbank, or EMBL format.  The Genbank and EMBL parsers are unsophisticated and have not been thoroughly tested, however, so we recommend using FASTA whenever possible.
+The *-i* option specifies the input file, which can be either single/multiple FASTA, Genbank, or EMBL format.  The Genbank and EMBL parsers are unsophisticated and have not been thoroughly tested, however, so we recommend using FASTA whenever possible.
 
-The *-o* option specifies the output file (gene coordinates), and the *-a* option specifies where to write the protein translations.  Protein translations are optional, but most users want this information.
+The *-o* option specifies the output file (gene coordinates), and the *-a* option specifies where to write the protein translations.  Protein translations are optional, but most users want this information by default.
 
-By default, Prodigal reads from stdin and writes to stdout, so the following also works:
+With no input or output files specified, Prodigal reads from stdin and writes to stdout.  So the following works also:
 
 ```bash
 $ prodigal < my.genome.fna > gene.coords.gbk
@@ -98,3 +98,5 @@ $ prodigal -i genome2.fna -t genome1.trn -o genome2.genes -a genome2.proteins
 ```
 
 _**Prodigal 2.x**_: Previous versions of Prodigal did not explicitly have a training mode.  Training was invoked by simply calling the *-t* option with a file that did not already exist.  Analyzing using a training file worked as above; if the file specified by *-t* exists, Prodigal 2.x reads and uses it.  This was deemed clunky and confusing, and so we made the user explicitly specify training mode in newer versions.
+
+For additional guidance based on the type of input sequence, see [Advice By Input Type](https://www.github.com/hyattpd/Prodigal/wiki/Advice-By-Input-Type).
