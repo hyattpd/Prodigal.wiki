@@ -97,6 +97,6 @@ To read in the *genome 1* training file and use it to analyze *genome 2*, one wo
 $ prodigal -i genome2.fna -t genome1.trn -o genome2.gbk -a genome2.faa
 ```
 
-_**Prodigal 2.x**_: Previous versions of Prodigal did not explicitly have a training mode.  Training was invoked by simply calling the *-t* option with a file that did not already exist.  Analyzing using a training file worked as above; if the file specified by *-t* exists, Prodigal 2.x reads and uses it.  This was deemed clunky and confusing, and so we made the user explicitly specify training mode in newer versions.
+_**Prodigal 2.x**_: Previous versions of Prodigal did not explicitly have a training mode.  Training was invoked by simply calling the *-t* option with a file that did not already exist.  Analyzing using a training file worked as above; if the file specified by *-t* exists, Prodigal 2.x reads and uses it.  We decided this was too clunky and confusing, so we made the user explicitly specify training mode in newer versions.
 
 For additional guidance based on the type of input sequence, see [Advice By Input Type](https://www.github.com/hyattpd/Prodigal/wiki/Advice-By-Input-Type).
