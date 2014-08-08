@@ -22,15 +22,15 @@ In most cases, draft genomes should be analyzed in [Normal Mode](https://www.git
 If Prodigal is having trouble building a good training set (due to the sequence being in too many contigs), it will likely output a warning that looks like this:
 
 ```
-Warning:  Average training set contig length is short at 720.10 bases.
+Warning: Average training set contig length is short at 720.10 bases.
 You may get better results with the '-p anon' option.
 
 
-Warning: training sequence is highly fragmented.
+Warning: Training sequence is highly fragmented.
 You may get better results with the '-p anon' option.
 ```
 
-By default, Prodigal's parameters are ideal for scaffolds and/or multiple FASTA with many contigs.  Partial genes are allowed to run into gaps of N's, which means you should get the same results analyzing 1000 contigs in one file, or analyzing 1 scaffold with the 1000 contigs joined together by runs of N's.  In addition, genes are allowed to run off the edges.  You should **never** use the *-c* option with draft genomes.
+By default, Prodigal's parameters are ideal for scaffolds and/or multiple FASTA with many contigs.  Partial genes are allowed to run into gaps of N's, which means you should get the same results analyzing 1000 contigs in one file, or analyzing one scaffold with the 1000 contigs joined together by runs of N's.  In addition, genes are allowed to run off the edges.  You should **never** use the *-c* option with draft genomes.
 
 Prodigal can handle gaps (defined as two or more consecutive codons of completely ambiguous characters) a variety of ways, using the *-e* option:
 
@@ -42,7 +42,7 @@ Prodigal can handle gaps (defined as two or more consecutive codons of completel
                           2:    Do not treat N's as gaps.
 ```
 
-In some rare cases, where you are certain you have the exactly correct number of N's in the gap (so as to preserve reading frame), you might choose the *-e 2* option, which would allow Prodigal to build gene models that span the gap.  You might also use this option if your sequence is low quality and contains many short runs of N's that are not meant to be treated as gaps.
+In some rare cases, where you are certain you have the exactly correct number of N's in all your gaps (so as to preserve reading frame), you might choose the *-e 2* option, which would allow Prodigal to build gene models that span the gap.  You might also use this option if your sequence is low quality and contains many short runs of N's that are not meant to be treated as gaps.
 
 _**Prodigal 2.x**_:  Older versions of Prodigal do not contain gap handling (except for the *-m* option, which acts similarly to *-e 1* above, but requires a run of 50 N's before it considers it a gap).
 
