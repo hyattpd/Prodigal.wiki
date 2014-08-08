@@ -11,7 +11,7 @@ Welcome to the Prodigal wiki.  Here you will find plenty of information to get y
   * [Normal Mode](https://www.github.com/hyattpd/prodigal/wiki/Gene-Prediction-Modes#normal-mode)
   * [Anonymous Mode](https://www.github.com/hyattpd/prodigal/wiki/Gene-Prediction-Modes#anonymous-mode)
   * [Training Mode](https://www.github.com/hyattpd/prodigal/wiki/Gene-Prediction-Modes#training-mode)
-* [Advice by Input Type](https://www.github.com/hyattpd/prodigal/wiki/Advice-by-Input-Type]
+* [Advice by Input Type](https://www.github.com/hyattpd/prodigal/wiki/Advice-by-Input-Type)
   * [Finished Genomes](https://www.github.com/hyattpd/prodigal/wiki/Advice-by-Input-Type#finished-genomes)
   * [Draft Genomes](https://www.github.com/hyattpd/prodigal/wiki/Advice-by-Input-Type#draft-genomes)
   * [Metagenomes](https://www.github.com/hyattpd/prodigal/wiki/Advice-by-Input-Type#metagenomes)
