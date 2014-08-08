@@ -1,11 +1,11 @@
-### Finished Genomes
+#### Finished Genomes
 
-### Draft Genomes
+#### Draft Genomes
 
-### Metagenomes
+#### Metagenomes
 
-### Alternate Genetic Codes
+#### Alternate Genetic Codes
 
-### Organisms with Gene Decay
+#### Organisms with Gene Decay
 
-### Plasmids, Viruses, and Other Short Sequences
+#### Plasmids, Viruses, and Other Short Sequences
