@@ -17,6 +17,20 @@ Plasmids are trickier, and it isn't clear what the best approach is.  They can e
 
 #### Draft Genomes
 
+In most cases, draft genomes should be analyzed in [Normal Mode](https://www.github.com/hyattpd/Prodigal/wiki/Gene-Prediction-Modes#normal-mode).  Prodigal should do fine even if the average contig length is small (3000+bp).  Alternatively, the presence of even one long contig is usually sufficient to provide good training data.
+
+By default, Prodigal's parameters are ideal for scaffolds and/or multiple FASTA with many contigs.  Partial genes are allowed to run into gaps of N's, which means you should get the same results analyzing 1000 contigs in one file, or analyzing 1 scaffold with the 1000 contigs joined together by runs of N's.  In addition, genes are allowed to run off the edges.  You should **never** use the *-c* option with draft genomes.
+
+Prodigal can handle gaps (defined as two or more consecutive codons of completely ambiguous characters) a variety of ways, using the *-e* option:
+
+```
+  -e, --gap_mode:       Specify gap-handling behavior.
+                          0:    Partial genes run into gaps.
+                                (Default)
+                          1:    Genes cannot run into gaps.
+                          2:    Do not treat N's as gaps.
+```
+
 #### Metagenomes
 
 #### Alternate Genetic Codes
