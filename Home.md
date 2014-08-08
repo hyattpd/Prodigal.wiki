@@ -4,6 +4,9 @@ Welcome to the Prodigal wiki.  Here you will find plenty of information to get y
 
 * [What is Prodigal?](https://www.github.com/hyattpd/prodigal/wiki/Introduction)
 * [Installing Prodigal](https://www.github.com/hyattpd/prodigal/wiki/Installation)
+  * [Installing on Mac OS X](https://www.github.com/hyattpd/prodigal/wiki/Installation#installing-on-mac-os-x)
+  * [Installing on Generic Unix](https://www.github.com/hyattpd/prodigal/wiki/Installation#installing-on-generic-unix)
+  * [Installing on Windows](https://www.github.com/hyattpd/prodigal/wiki/Installation#installing-in-windows)
 * [Gene Prediction Modes](https://www.github.com/hyattpd/prodigal/wiki/Gene-Prediction-Modes)
   * [Normal Mode](https://www.github.com/hyattpd/prodigal/wiki/Gene-Prediction-Modes#normal-mode)
   * [Anonymous Mode](https://www.github.com/hyattpd/prodigal/wiki/Gene-Prediction-Modes#anonymous-mode)
