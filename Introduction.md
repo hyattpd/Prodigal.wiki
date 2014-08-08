@@ -26,9 +26,7 @@ Prodigal was developed jointly between [Oak Ridge National Laboratory](http://or
 * **Deal with frame shifts**: Prodigal does not contain any logic to handle insertions or deletions.  These types of sequencing errors will have a deleterious effect on Prodigal's gene predictions.
 * **Viral gene prediction**: Prodigal has not been tested by the authors on viruses, although it is likely the *anonymous* mode would work in such cases; however, Prodigal contains no special rules or routines to handle viral genomes.
 
-#### *Prodigal 2.x*
-
-Older versions of Prodigal do not contain special rules for handling gaps and scaffolds, do not automatically distinguish between genetic codes 11 and 4, and do not provide summary statistics for each genome.
+_*Prodigal 2.x*_: Older versions of Prodigal do not contain special rules for handling gaps and scaffolds, do not automatically distinguish between genetic codes 11 and 4, and do not provide summary statistics for each genome.
 
 #### License
 
