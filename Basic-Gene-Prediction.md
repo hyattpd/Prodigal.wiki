@@ -3,7 +3,10 @@ Prodigal provides support for two major types of gene prediction.
 * *Normal*, in which Prodigal takes the sequence you provide it, studies it, learns its properties, and then predicts genes based on those properties.
 * *Anonymous*, in which Prodigal applies pre-calculated training files to the provided input sequence and predicts genes based on the best results.
 
-Which of these two methods is right for your sequence depends on what type of data set you are analyzing.  Below we provide a guide to help you choose the correct way to run Prodigal for the most common types of input.
+Which of these two methods is right for your sequence depends on what type of data set you are analyzing.  Normal mode should be used whenever you have sufficient data for Prodigal to train on (100kb+ for good 3' predictions, 500kb+ for good 5' predictions).  Anonymous mode should be used on metagenomic data sets, or on sequences too short to provide good training data.
+
+* *Normal*: finished genomes, reasonably quality draft genomes, big viruses.
+* *Anonymous*: metagenomes, low quality draft genomes, small viruses, small plasmids.
 
 ### High Quality Genomes
 
