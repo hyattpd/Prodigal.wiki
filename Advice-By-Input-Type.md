@@ -8,7 +8,7 @@ For genomes where you are sure the first and last bases of the sequence(s) do no
 
 ```
    -c, --closed:         Closed ends.  Do not allow partial genes
-                        at edges of sequence.
+                         at edges of sequence.
 ```
 
 If the genome consists of multiple chromosomes, you can analyze them together or separately.  Chromosomes should only be separated if (1) each chromosome is at least 500kb, and (2) you have reason to believe the chromosomes are quite different in terms of GC content, RBS motif usage, and other parameters.
