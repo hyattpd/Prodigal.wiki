@@ -44,7 +44,7 @@ Prodigal can handle gaps (defined as two or more consecutive codons of completel
 
 In some rare cases, where you are certain you have the exactly correct number of N's in all your gaps (so as to preserve reading frame), you might choose the *-e 2* option, which would allow Prodigal to build gene models that span the gap.  You might also use this option if your sequence is low quality and contains many short runs of N's that are not meant to be treated as gaps.
 
-_**Prodigal 2.x**_:  Older versions of Prodigal do not contain gap handling (except for the *-m* option, which acts similarly to *-e 1* above, but requires a run of 50 N's before it considers it a gap).
+>_**Prodigal 2.x**_:  Older versions of Prodigal do not contain gap handling (except for the *-m* option, >which acts similarly to *-e 1* above, but requires a run of 50 N's before it considers it a gap).
 
 If you feel like your draft genome is in too many contigs to get a good result (or if you see the warnings shown above), an alternative is to find a closely related genome that is finished, train on it, and use that training file to analyze your highly fragmented draft genome.  This process is described in the section on [Training Mode](https://www.github.com/hyattpd/Prodigal/wiki/Gene-Prediction-Modes#training-mode).
 
