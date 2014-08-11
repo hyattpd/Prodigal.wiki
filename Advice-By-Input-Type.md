@@ -62,6 +62,8 @@ Similarly, you might bin the sequences using a classification program (these pro
 
 Both of the above solutions should produce better results than anonymous mode, since Prodigal always does better when it can train on the sequence itself rather than relying on preset training files.  These methods involve a lot of preprocessing work, though, and cannot be run as easily in parallel.  The fastest solution is just to use anonymous mode.
 
+Sequencing errors, once common in metagenomic samples, are becoming less of a problem as sequencing technology improves.  We chose not to spend time addressing this issue in Prodigal.  Nonetheless, if your reads contain many insertions/deletions, you may be better off analyzing your sample with a program like [FragGeneScan](http://omics.informatics.indiana.edu/FragGeneScan/), which is specifically designed to handle sequencing errors.
+
 #### Alternate Genetic Codes
 
 Prodigal supports [all genetic codes defined by NCBI](http://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi).  Most bacteria and archaea use genetic code 11, which uses three stop codons (TAA, TGA, and TAG).  Some bacteria do not use TGA as a stop codon.  *Mycoplasma*, *spiroplasma*, and *ureaplasma* translate UGA to tryptophan (W) (genetic code 4), while bacteria using genetic code 25 translate UGA to glycine (G).
@@ -103,8 +105,16 @@ Warning: Average training gene length is low (459.7).
 Double check translation table or check for pseudogenes/gene decay.
 ```
 
-then something may be "wrong" with the final gene predictions.  The organism may have undergone extensive gene decay (like in *Mycobacterium leprae*, for example), and many of the genes predicted by Prodigal may be gene fragments, pseudogenes, or simply nonsense (false positives).  In such cases, you may have to filter out a lot of these predictions.
+then something may be "wrong" with the final gene predictions.  Prodigal prints the above warning when the average gene length in its training set is less than 600bp.  Some organisms may just have smaller than average genes.  If that's the case, you can ignore the warnings and proceed as normal
+
+However, the organism may have undergone extensive gene decay (like in *Mycobacterium leprae*, for example), and many of the genes predicted by Prodigal may be gene fragments, pseudogenes, or simply nonsense (false positives).  In such cases, you may have to filter out a lot of these predictions.
 
 One alternative which may help is to train on a closely related genome using [Training Mode](https://www.github.com/hyattpd/Prodigal/wiki/Gene-Prediction-Modes#training-mode).  For example, if Prodigal is trained on *Mycobacterium tuberculosis*, and that training file is applied to *Mycobacterium leprae*, then Prodigal predicts many fewer genes than when run in normal mode directly on *M. leprae*.  In order for this process to work, the training genome must be good quality (and not have undergone decay itself) and not be too distant from the genome you wish to analyze.
  
-#### Plasmids, Viruses, and Other Short Sequences
+#### Plasmids, Phages, Viruses, and Other Short Sequences
+
+Isolated, short sequences (<100kbp) such as plasmids, phages, and viruses should generally be analyzed using [Anonymous Mode](https://www.github.com/hyattpd/Prodigal/wiki/Gene-Prediction-Modes#anonymous-mode).  In the case of plasmids, you may be better off combining the plasmids with the chromosomes and running everything in [Normal Mode](https://www.github.com/hyattpd/Prodigal/wiki/Gene-Prediction-Modes#normal-mode).  If you believe the plasmid to be quite different from the rest of the genome, however, then anonymous mode is the best option.
+
+We have never extensively examined exactly how much sequence Prodigal requires in order to produce good results.  It is our general feeling that 20kbp-100kbp is too short to gather enough statistics to predict genes well, but we have no actual data to support this claim.  If you feel comfortable running 50kbp sequences in normal mode, and you're happy with the results you're getting, then, by all means, continue to do so.  Start sites, especially, require a lot of data (100kbp may only be ~80 or so start sites in the training set, since Prodigal only trains on the starts of longer ORFs).  We recommend 500kbp+ to get ideal 5' predictions, although this is likely on the conservative side.  If your sequence is in this nebulous range (20kbp to 100kbp for 3' predictions, 100kbp to 500kbp for 5' predictions), you may try running both normal and anonymous mode and manually inspecting the results for any differences.
+
+Prodigal contains no special routines to deal with viruses.  As such, it cannot handle certain phenomena that occur sometimes in viruses, such as translational frame shifts.  Viruses should generally be analyzed as above, with short genomes analyzed in anonymous mode and longer ones in normal mode.
