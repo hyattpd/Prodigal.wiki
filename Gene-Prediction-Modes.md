@@ -1,3 +1,7 @@
+[Normal Mode](#normal-mode)
+[Anonymous Mode](#anonymous-mode)
+[Training Mode](#training-mode)
+
 Prodigal provides support for two major types of gene prediction.
 
 * *Normal*, in which Prodigal takes the sequence you provide it, studies it, learns its properties, and then predicts genes based on those properties.
