@@ -92,7 +92,7 @@ Autodetection is highly reliable and shouldn't make any mistakes (we tested on 2
                           #:    Other genetic codes 1-25
 ```
 
-This will be necessary for any organisms using genetic code 25, and potentially some 4's that don't get recognized by the autodetection.  If you know the genetic code, you might as well override the autodetection and explicitly specify it using this option.
+This will be necessary for any organisms using genetic code 25, and potentially some 4's that don't get recognized by the autodetection.  If you know the genetic code of your genome, you might as well override the autodetection and explicitly specify it using this option.
 
 #### Organisms with Gene Decay
 
