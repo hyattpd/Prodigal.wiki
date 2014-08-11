@@ -60,9 +60,26 @@ Similarly, you might bin the sequences using a classification program (these pro
 
 **TIP**: Never analyze a multiple FASTA file containing sequences from more than one genome using normal mode.  The only exception to this rule would be if the genomes are closely related (strains of the same species).
 
-Both of the above solutions should produce better results than anonymous mode, since Prodigal always does better when it can train on the sequence itself rather than relying on preset training files.  These methods involve a lot of preprocessing work, though, and cannot be easily run in parallel.  The fastest solution is just to use anonymous mode.
+Both of the above solutions should produce better results than anonymous mode, since Prodigal always does better when it can train on the sequence itself rather than relying on preset training files.  These methods involve a lot of preprocessing work, though, and cannot be run as easily in parallel.  The fastest solution is just to use anonymous mode.
 
 #### Alternate Genetic Codes
+
+Prodigal supports [all genetic codes defined by NCBI](http://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi).  Most bacteria and archaea use genetic code 11, which uses three stop codons (TAA, TGA, and TAG).  Some bacteria do not use TGA as a stop codon.  *Mycoplasma*, *spiroplasma*, and *ureaplasma* translate UGA to tryptophan (W) (genetic code 4), while bacteria using genetic code 25 translate UGA to glycine (G).
+
+By default, Prodigal tries genetic code 11.  If the average gene length is too low, it tries genetic code 4.  If the average gene length is still too low, it reverts back to genetic code 11 and outputs a warning.  This looks like the following:
+
+```
+Building training set using genetic code 11...done!
+Checking average training gene length...459.7, too low.
+Trying genetic code 4...still bad, switching back to genetic code 11.
+Redoing genome with genetic code 11...done.
+
+Warning: Average training gene length is low (459.7).
+Double check translation table or check for pseudogenes/gene decay.
+
+Examining upstream regions and training starts...done.
+```
+
 
 #### Organisms with Gene Decay
 
