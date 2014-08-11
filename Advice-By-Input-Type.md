@@ -52,7 +52,7 @@ If your genome is in low quality draft, and you do not have a high quality close
 
 #### Metagenomes
 
-The simplest solution to metagenomes is to put all the sequences in one FASTA file and analyze them in [Anonymous Mode](https://www.github.com/hyattpd/Prodigal/wiki/Gene-Prediction-Modes#anonymous-mode).  This will produce reasonable results (about 95% as good as if Prodigal had been trained on the actual genomes).
+The simplest approach for metagenomes is to put all the sequences in one FASTA file and analyze them in [Anonymous Mode](https://www.github.com/hyattpd/Prodigal/wiki/Gene-Prediction-Modes#anonymous-mode).  This will produce reasonable results (about 95% as good as if Prodigal had been trained on the actual genomes).  It also has the advantage of being easily parallelized, as each sequence in the file can be processed independently from any other sequence in the file.
 
 A more ideal solution, when possible, is to assemble as many genomes as you can from the sample, put each genome into a FASTA file, and analyze each genome using [Normal Mode](https://www.github.com/hyattpd/Prodigal/wiki/Gene-Prediction-Modes#normal-mode).  You can then analyze the leftovers using anonymous mode.
 
@@ -60,7 +60,7 @@ Similarly, you might bin the sequences using a classification program (these pro
 
 **TIP**: Never analyze a multiple FASTA file containing sequences from more than one genome using normal mode.  The only exception to this rule would be if the genomes are closely related (strains of the same species).
 
-Both of the above solutions should produce better results than anonymous mode, since Prodigal always does better when it can train on the sequence itself rather than relying on preset training files.  These methods involve a lot of preprocessing work, though; the simplest solution to get genes quickly is just to use anonymous mode.
+Both of the above solutions should produce better results than anonymous mode, since Prodigal always does better when it can train on the sequence itself rather than relying on preset training files.  These methods involve a lot of preprocessing work, though, and cannot be easily run in parallel.  The fastest solution is just to use anonymous mode.
 
 #### Alternate Genetic Codes
 
