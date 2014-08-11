@@ -96,6 +96,8 @@ Autodetection is highly reliable and shouldn't make any mistakes (we tested on 2
 
 This will be necessary for any organisms using genetic code 25, and potentially some 4's that don't get recognized by the autodetection.  If you know the genetic code of your genome, you might as well override the autodetection and explicitly specify it using this option.
 
+>_**Prodigal 2.x**_: Previous versions of Prodigal just do genetic code 11 by default, and do not autodetect 11 and 4.  To analyze a genome with genetic code 4, you must explicitly specify this translation table with the *-g 4* option.
+
 #### Organisms with Gene Decay
 
 If you run Prodigal in normal mode and you see the following warning:
@@ -106,6 +108,8 @@ Double check translation table or check for pseudogenes/gene decay.
 ```
 
 then something may be "wrong" with the final gene predictions.  Prodigal prints the above warning when the average gene length in its training set is less than 600bp.  Some organisms may just have smaller than average genes.  If that's the case, you can ignore the warnings and proceed as normal
+
+>_**Prodigal 2.x**_:  Previous versions of Prodigal do not output a warning about potential gene decay.
 
 However, the organism may have undergone extensive gene decay (like in *Mycobacterium leprae*, for example), and many of the genes predicted by Prodigal may be gene fragments, pseudogenes, or simply nonsense (false positives).  In such cases, you may have to filter out a lot of these predictions.
 
