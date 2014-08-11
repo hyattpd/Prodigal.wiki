@@ -1,3 +1,10 @@
+* [Finished Genomes](#finished-genomes)
+* [Draft Genomes](#draft-genomes)
+* [Metagenomes](#metagenomes)
+* [Alternate Genetic Codes](#alternate-genetic-codes)
+* [Organisms with Gene Decay](#organisms-with-gene-decay)
+* [Plasmids, Phages, Viruses, and Other Short Sequences](#plasmids-phages-viruses-and-other-short-sequences)
+
 #### Finished Genomes
 
 We define a *finished genome* to be a genome where each chromosome or plasmid is in one contig, and there are no runs of N's (gaps).
