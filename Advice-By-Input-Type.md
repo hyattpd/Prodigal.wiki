@@ -58,7 +58,7 @@ A more ideal solution, when possible, is to assemble as many genomes as you can 
 
 Similarly, you might bin the sequences using a classification program (these programs usually rely on GC content, BLAST searches, or other information).  You could then make a multiple FASTA file from each bin and analyze it using normal mode.
 
->**TIP**: Never analyze a multiple FASTA file containing sequences from more than one genome using normal >mode.  The only exception to this rule would be if the genomes are closely related (strains of the same >species).
+>**TIP**: Never analyze a multiple FASTA file containing sequences from more than one genome using normal mode.  The only exception to this rule would be if the genomes are closely related (strains of the same species).
 
 Both of the above solutions should produce better results than anonymous mode, since Prodigal always does better when it can train on the sequence itself rather than relying on preset training files.  These methods involve a lot of preprocessing work, though, and cannot be run as easily in parallel.  The fastest solution is just to use anonymous mode.
 
