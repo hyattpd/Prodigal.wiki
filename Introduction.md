@@ -1,4 +1,4 @@
-[Prodigal](http://prodigal.ornl.gov) is protein-coding gene prediction software for bacterial and archaeal genomes.  The acronym stands for <b>PRO</b>karyotic <b>DY</b>namic Programming <b>G</b>enefinding <b>AL</b>gorithm.  [Dictionary.com](http://dictionary.reference.com/browse/prodigal?s=t) provides several definitions of the word "prodigal".  The one the authors wish to invoke is:
+[Prodigal](http://prodigal.ornl.gov) is a protein-coding gene prediction software tool for bacterial and archaeal genomes.  The acronym stands for <b>PRO</b>karyotic <b>DY</b>namic Programming <b>G</b>enefinding <b>AL</b>gorithm.  [Dictionary.com](http://dictionary.reference.com/browse/prodigal?s=t) provides several definitions of the word "prodigal".  The one the authors wish to invoke is:
 
 > **3.** lavishly abundant; profuse: *nature's prodigal resources.*
 
