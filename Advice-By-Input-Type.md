@@ -96,4 +96,15 @@ This will be necessary for any organisms using genetic code 25, and potentially 
 
 #### Organisms with Gene Decay
 
+If you run Prodigal in normal mode and you see the following warning:
+
+```
+Warning: Average training gene length is low (459.7).
+Double check translation table or check for pseudogenes/gene decay.
+```
+
+then something may be "wrong" with the final gene predictions.  The organism may have undergone extensive gene decay (like in *Mycobacterium leprae*, for example), and many of the genes predicted by Prodigal may be gene fragments, pseudogenes, or simply nonsense (false positives).  In such cases, you may have to filter out a lot of these predictions.
+
+One alternative which may help is to train on a closely related genome using [Training Mode](https://www.github.com/hyattpd/Prodigal/wiki/Gene-Prediction-Modes#training-mode).  For example, if Prodigal is trained on *Mycobacterium tuberculosis*, and that training file is applied to *Mycobacterium leprae*, then Prodigal predicts many fewer genes than when run in normal mode directly on *M. leprae*.  In order for this process to work, the training genome must be good quality (and not have undergone decay itself) and not be too distant from the genome you wish to analyze.
+ 
 #### Plasmids, Viruses, and Other Short Sequences
