@@ -73,7 +73,7 @@ To run Prodigal in anonymous mode, just add a '*-p* *anon*' option to the comman
 $ prodigal -i metagenome.fna -o coords.gbk -a proteins.faa -p anon
 ```
 
-_**Prodigal 2.x**_: In older versions of Prodigal, this mode was known as *metagenomic* mode, and was invoked using the *-p meta* option.  Prodigal 3.x will continue to support this syntax, although *-p meta* is considered deprecated.  We chose to rename this mode to anonymous mode since this more accurately describes its function, which is not solely limited to metagenomic sequences.
+>_**Prodigal 2.x**_: In older versions of Prodigal, this mode was known as *metagenomic* mode, and was invoked using the *-p meta* option.  Prodigal 3.x will continue to support this syntax, although *-p meta* is considered deprecated.  We chose to rename this mode to anonymous mode since this more accurately describes its function, which is not solely limited to metagenomic sequences.
 
 #### Training Mode
 
@@ -97,6 +97,6 @@ To read in the *genome 1* training file and use it to analyze *genome 2*, one wo
 $ prodigal -i genome2.fna -t genome1.trn -o genome2.gbk -a genome2.faa
 ```
 
-_**Prodigal 2.x**_: Previous versions of Prodigal did not explicitly have a training mode.  Training was invoked by simply calling the *-t* option with a file that did not already exist.  Analyzing using a training file worked as above; if the file specified by *-t* exists, Prodigal 2.x reads and uses it.  We decided this was too clunky and confusing, so we made the user explicitly specify training mode in newer versions.
+>_**Prodigal 2.x**_: Previous versions of Prodigal did not explicitly have a training mode.  Training was invoked by simply calling the *-t* option with a file that did not already exist.  Analyzing using a training file worked as above; if the file specified by *-t* exists, Prodigal 2.x reads and uses it.  We decided this was too clunky and confusing, so we made the user explicitly specify training mode in newer versions.
 
 For additional guidance based on the type of input sequence, see [Advice By Input Type](https://www.github.com/hyattpd/Prodigal/wiki/Advice-By-Input-Type).
