@@ -80,6 +80,19 @@ Double check translation table or check for pseudogenes/gene decay.
 Examining upstream regions and training starts...done.
 ```
 
+Prodigal cannot automatically distinguish between genetic code 4 and genetic code 25.  In such cases, it will likely choose genetic code 4, and you will need to rerun manually using genetic code 25.
+
+Autodetection is highly reliable and shouldn't make any mistakes (we tested on 20,000 genomes and it did not make any errors in genetic code determination).  However, the user can also explicitly specify genetic code using the *-g* option.
+
+```
+  -g, --trans_table:    Specify a translation table to use.
+                          auto: Tries 11 then 4 (Default)
+                          11:   Standard Bacteria/Archaea
+                          4:    Mycoplasma/Spiroplasma
+                          #:    Other genetic codes 1-25
+```
+
+This will be necessary for any organisms using genetic code 25, and potentially some 4's that don't get recognized by the autodetection.  If you know the genetic code, you might as well override the autodetection and explicitly specify it using this option.
 
 #### Organisms with Gene Decay
 
