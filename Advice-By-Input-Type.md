@@ -13,7 +13,7 @@ For genomes where you are sure the first and last bases of the sequence(s) do no
 
 If the genome consists of multiple chromosomes, you can analyze them together or separately.  Chromosomes should only be separated if (1) each chromosome is at least 500kb, and (2) you have reason to believe the chromosomes are quite different in terms of GC content, RBS motif usage, and other parameters.
 
-Plasmids are trickier, and it isn't clear what the best approach is.  They can either be included alongside the chromosomes (in which case Prodigal will train on the chromosomes and plasmids together), or you can analyze them separately, [as discussed below](#plasmids-viruses-and-other-short-sequences).  Your decision should be guided again by whether or not the plasmid is similar or different to the rest of the genome.
+Plasmids are trickier, and it isn't clear what the best approach is.  They can either be included alongside the chromosomes (in which case Prodigal will train on the chromosomes and plasmids together), or you can analyze them separately, [as discussed below](#plasmids-viruses-and-other-short-sequences).  Your decision should be guided again by whether or not the plasmid is similar to or different from the rest of the genome.
 
 #### Draft Genomes
 
