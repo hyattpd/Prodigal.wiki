@@ -19,7 +19,7 @@ Plasmids are trickier, and it isn't clear what the best approach is.  They can e
 
 In most cases, draft genomes should be analyzed in [Normal Mode](https://www.github.com/hyattpd/Prodigal/wiki/Gene-Prediction-Modes#normal-mode).  Prodigal should do fine even if the average contig length is small (3000+bp).  Alternatively, the presence of even one long contig is usually sufficient to provide good training data.  
 
-If Prodigal is having trouble building a good training set (due to the sequence being in too many contigs), it will likely output a warning that looks like this:
+If Prodigal is having trouble building a good training set (due to the sequence being in too many contigs), it will output warnings that looks like this:
 
 ```
 Warning: Average training set contig length is short at 720.10 bases.
@@ -46,9 +46,9 @@ In some rare cases, where you are certain you have the exactly correct number of
 
 _**Prodigal 2.x**_:  Older versions of Prodigal do not contain gap handling (except for the *-m* option, which acts similarly to *-e 1* above, but requires a run of 50 N's before it considers it a gap).
 
-If you feel like your draft genome is in too many contigs to get a good result (and definitely if you see the warnings shown above), an alternative is to find a closely related genome that is finished, train on it, and use that training file to analyze your highly fragmented draft genome.  This process is described in the section on [Training Mode](https://www.github.com/hyattpd/Prodigal/wiki/Gene-Prediction-Modes#training-mode).
+If you feel like your draft genome is in too many contigs to get a good result (or if you see the warnings shown above), an alternative is to find a closely related genome that is finished, train on it, and use that training file to analyze your highly fragmented draft genome.  This process is described in the section on [Training Mode](https://www.github.com/hyattpd/Prodigal/wiki/Gene-Prediction-Modes#training-mode).
 
-If your genome is in low quality draft, and you do not have any high quality closely related genome to train on, you should analyze the sequence in [Anonymous Mode](https://www.github.com/hyattpd/Prodigal/wiki/Gene-Prediction-Modes#anonymous-mode).
+If your genome is in low quality draft, and you do not have a high quality closely related genome to train on, you should analyze the sequence in [Anonymous Mode](https://www.github.com/hyattpd/Prodigal/wiki/Gene-Prediction-Modes#anonymous-mode).
 
 #### Metagenomes
 
