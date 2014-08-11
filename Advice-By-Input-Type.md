@@ -19,7 +19,7 @@ Plasmids are trickier, and it isn't clear what the best approach is.  They can e
 
 In most cases, draft genomes should be analyzed in [Normal Mode](https://www.github.com/hyattpd/Prodigal/wiki/Gene-Prediction-Modes#normal-mode).  Prodigal should do fine even if the average contig length is small (3000+bp).  Alternatively, the presence of even one long contig is usually sufficient to provide good training data.  
 
-If Prodigal is having trouble building a good training set (due to the sequence being in too many contigs), it will output warnings that looks like this:
+If Prodigal is having trouble building a good training set (due to the sequence being in too many contigs), it will output warnings that look like this:
 
 ```
 Warning: Average training set contig length is short at 720.10 bases.
@@ -51,6 +51,16 @@ If you feel like your draft genome is in too many contigs to get a good result (
 If your genome is in low quality draft, and you do not have a high quality closely related genome to train on, you should analyze the sequence in [Anonymous Mode](https://www.github.com/hyattpd/Prodigal/wiki/Gene-Prediction-Modes#anonymous-mode).
 
 #### Metagenomes
+
+The simplest solution to metagenomes is to put all the sequences in one FASTA file and analyze them in [Anonymous Mode](https://www.github.com/hyattpd/Prodigal/wiki/Gene-Prediction-Modes#anonymous-mode).  This will produce reasonable results (about 95% as good as if Prodigal had been trained on the actual genomes).
+
+A more ideal solution, when possible, is to assemble as many genomes as you can from the sample, put each genome into a FASTA file, and analyze each genome using [Normal Mode](https://www.github.com/hyattpd/Prodigal/wiki/Gene-Prediction-Modes#normal-mode).  You can then analyze the leftovers using anonymous mode.
+
+Similarly, you might bin the sequences using a classification program (these programs usually rely on GC content, BLAST searches, or other information).  You could then make a multiple FASTA file from each bin and analyze it using normal mode.
+
+**TIP**: Never analyze a multiple FASTA file containing sequences from more than one genome using normal mode.  The only exception to this rule would be if the genomes are closely related (strains of the same species).
+
+Both of the above solutions should produce better results than anonymous mode, since Prodigal always does better when it can train on the sequence itself rather than relying on preset training files.  These methods involve a lot of preprocessing work, though; the simplest solution to get genes quickly is just to use anonymous mode.
 
 #### Alternate Genetic Codes
 
