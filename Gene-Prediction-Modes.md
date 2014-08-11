@@ -1,6 +1,6 @@
-[Normal Mode](#normal-mode)
-[Anonymous Mode](#anonymous-mode)
-[Training Mode](#training-mode)
+* [Normal Mode](#normal-mode)
+* [Anonymous Mode](#anonymous-mode)
+* [Training Mode](#training-mode)
 
 Prodigal provides support for two major types of gene prediction.
 
