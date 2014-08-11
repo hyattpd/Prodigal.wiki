@@ -1,11 +1,8 @@
-* [Normal Mode](#normal-mode)
-* [Anonymous Mode](#anonymous-mode)
-* [Training Mode](#training-mode)
+Prodigal provides support for three modes of gene prediction.
 
-Prodigal provides support for two major types of gene prediction.
-
-* *Normal*, in which Prodigal takes the sequence you provide it, studies it, learns its properties, and then predicts genes based on those properties.
-* *Anonymous*, in which Prodigal applies pre-calculated training files to the provided input sequence and predicts genes based on the best results.
+* [Normal Mode](#normal-mode), in which Prodigal takes the sequence you provide it, studies it, learns its properties, and then predicts genes based on those properties.
+* [Anonymous Mode](#anonymous-mode), in which Prodigal applies pre-calculated training files to the provided input sequence and predicts genes based on the best results.
+* [Training Mode](#training-mode), which works like normal mode, but Prodigal saves a training file for future use.
 
 Which of these two methods is right for your sequence depends on what type of data set you are analyzing.  Normal mode should be used whenever you have sufficient data for Prodigal to train on (100kb+ for good 3' predictions, 500kb+ for good 5' predictions).  Anonymous mode should be used on metagenomic data sets, or on sequences too short to provide good training data.
 
