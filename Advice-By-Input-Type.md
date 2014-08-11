@@ -63,7 +63,7 @@ The simplest approach for metagenomes is to put all the sequences in one FASTA f
 
 A more ideal solution, when possible, is to assemble as many genomes as you can from the sample, put each genome into a FASTA file, and analyze each genome using [Normal Mode](https://www.github.com/hyattpd/Prodigal/wiki/Gene-Prediction-Modes#normal-mode).  You can then analyze the leftovers using anonymous mode.
 
-Similarly, you might bin the sequences using a classification program (these programs usually rely on GC content, BLAST searches, or other information).  You could then make a multiple FASTA file from each bin and analyze it using normal mode.
+Similarly, you might bin the sequences using a binning or classification program (these programs usually rely on GC content, BLAST searches, k-mer searches, or other information).  You could then make a multiple FASTA file from each bin and analyze it using normal mode.
 
 >**TIP**: Never analyze a multiple FASTA file containing sequences from more than one genome using normal mode.  The only exception to this rule would be if the genomes are closely related (strains of the same species).
 
