@@ -6,12 +6,12 @@ By default, Prodigal produces one output file, which consists of gene coordinate
 [Starts File](#starts-file)
 [Summary Statistics](#summary-statistics)
 
-### Gene Coordinates
+#### Gene Coordinates
 
-### Protein Translations
+#### Protein Translations
 
-### Nucleotide Sequences
+#### Nucleotide Sequences
 
-### Starts File
+#### Starts File
 
-### Summary Statistics
+#### Summary Statistics
