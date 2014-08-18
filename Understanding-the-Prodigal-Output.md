@@ -82,7 +82,7 @@ The fields in the semicolon-delimited string are as follows:
 * **sscore**: A score for the translation initiation site for this gene; it is the sum of the following three fields.
 * **rscore**: A score for the RBS motif of this gene.
 * **uscore**: A score for the sequence surrounding the start codon.
-* **tscore**: A score for the start codon type (ATG vs. GTG vs. TTG).
+* **tscore**: A score for the start codon type (ATG vs. GTG vs. TTG vs. Nonstandard).
 * **mscore**: A score for the remaining signals (stop codon type and leading/lagging strand information).
  
 > _**Prodigal 2.x**_: Older versions of Prodigal do not have the *stop_type*, *gc_skew*, or *mscore* fields.  In addition, the *uscore* field referred to a score of only the sequence upstream of the start codon.
