@@ -2,9 +2,9 @@
 
 Welcome to the Prodigal wiki.  Here you will find plenty of information to get you started predicting genes in your favorite bug.  This wiki has been written to reflect the options and behavior of the coming version, **Prodigal 3.0.0**.  If you are using a 2.x release, you should look for the **Prodigal 2.x** tags in each page; these sections provide the correct information for the older version.
 
-* [What is Prodigal?](https://www.github.com/hyattpd/prodigal/wiki/Introduction)
-* [Installing Prodigal](https://www.github.com/hyattpd/prodigal/wiki/Installation)
-  * [Installing on Mac OS X](https://www.github.com/hyattpd/prodigal/wiki/Installation#installing-on-mac-os-x)
+* [What is Prodigal?](Introduction)
+* [Installing Prodigal](Installation)
+  * [Installing on Mac OS X](Installation#installing-on-mac-os-x)
   * [Installing on Generic Unix](https://www.github.com/hyattpd/prodigal/wiki/Installation#installing-on-generic-unix)
   * [Installing on Windows](https://www.github.com/hyattpd/prodigal/wiki/Installation#installing-on-windows)
 * [Gene Prediction Modes](https://www.github.com/hyattpd/prodigal/wiki/Gene-Prediction-Modes)
