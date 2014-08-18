@@ -8,7 +8,7 @@ By default, Prodigal produces one output file, which consists of gene coordinate
 
 #### Gene Coordinates
 
-The *gene coordinates file* lists the location of each gene as well as some additional scoring information.  By default, Prodigal produces a "pseudo-Genbank" format; however, the user can specify some other output types via the *-f* option:
+The *gene coordinates file* lists the location of each gene as well as some additional scoring information.  By default, Prodigal produces a [Genbank-like feature table](http://www.insdc.org/files/feature_table.html); however, the user can specify some other output types via the *-f* option:
 
 ```
   -f, --output_format:  Specify output format.
