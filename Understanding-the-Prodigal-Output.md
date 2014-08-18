@@ -81,7 +81,7 @@ The fields in the semicolon-delimited string are as follows:
 * **cscore**: The hexamer coding portion of the score, i.e. how much this gene looks like a true protein.
 * **sscore**: A score for the translation initiation site for this gene; it is the sum of the following three fields.
 * **rscore**: A score for the RBS motif of this gene.
-* **uscore**: A score for the 
+* **uscore**: A score for the sequence surrounding the start codon.
 * **tscore**: A score for the start codon type (ATG vs. GTG vs. TTG).
 * **mscore**: A score for the remaining signals (stop codon type and leading/lagging strand information).
  
