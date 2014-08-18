@@ -50,7 +50,7 @@ The fields in this header are as follows:
 
 In addition to the strand (as specified by the "+/-" tag in GFF, or by the "complement" keyword indicating reverse strand in Genbank formats) and gene boundaries, Prodigal produces a semicolon-delimited string of name-value pairs (in the form *name=value*) with scoring and statistical information about each gene.  
 
-In Genbank format, this is placed on a "note" line, as like so:
+In Genbank format, this is placed on a "note" line, like so:
 ```
      CDS             2655..2882
                      /note="ID=1_3;partial=00;start_type=ATG;stop_type=TAA;rbs_motif=AGxAGG/AGGxGG;rbs_spac
