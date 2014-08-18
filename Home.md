@@ -24,7 +24,7 @@ Welcome to the Prodigal wiki.  Here you will find plenty of information to get y
   * [Nucleotide Sequences](https://www.github.com/hyattpd/prodigal/wiki/understanding-the-prodigal-output#nucleotide-sequences)
   * [Starts File](https://www.github.com/hyattpd/prodigal/wiki/understanding-the-prodigal-output#starts-file)
   * [Summary Statistics](https://www.github.com/hyattpd/prodigal/wiki/understanding-the-prodigal-output#summary-statistics)
-* [Option Cheat Sheet](option-cheat-sheet)
+* [Options Cheat Sheet](option-cheat-sheet)
 * [Next Steps](https://www.github.com/hyattpd/prodigal/wiki/Next Steps)
   * [Complete Annotation Options](https://www.github.com/hyattpd/prodigal/wiki/Next Steps#Complete Annotation Options)
   * [Visualization Options](https://www.github.com/hyattpd/prodigal/wiki/Parameters#Visualization Options)
