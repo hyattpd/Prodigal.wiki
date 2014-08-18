@@ -28,4 +28,3 @@ Welcome to the Prodigal wiki.  Here you will find plenty of information to get y
   * [Complete Annotation Options](https://www.github.com/hyattpd/prodigal/wiki/Next Steps#Complete Annotation Options)
   * [Visualization Options](https://www.github.com/hyattpd/prodigal/wiki/Parameters#Visualization Options)
 * [References](https://www.github.com/hyattpd/prodigal/wiki/References)
-* [3.0 Development Roadmap](https://www.github.com/hyattpd/prodigal/wiki/Prodigal3)
