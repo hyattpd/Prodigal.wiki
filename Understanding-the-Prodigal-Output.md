@@ -20,6 +20,30 @@ The *gene coordinates file* lists the location of each gene as well as some addi
 
 The *gff* parameter produces [Generic Feature Format Version 3](http://www.sequenceontology.org/gff3.shtml) output.  The *sqn* parameter produces a [Sequin Feature Table format](http://www.ncbi.nlm.nih.gov/projects/Sequin/QuickGuide/sequin.htm#FeatureTableFormat), although the user will still have to fill in product information to have a "submission-ready" Sequin file.  The *sco* parameter produces [Simple Coordinate Output](http://tico.gobics.de/ioexamples.jsp), suitable if the user only desires gene coordinates and nothing else.
 
+For each individual sequence in the FASTA input file, Prodigal produces a header containing a semicolon-delimited string with information about that sequence and how it was analyzed.  In Genbank format, this is placed on a "DEFINITION" line.  In GFF3, this information is separated into two comment lines.
+
+Sample Genbank header:
+```
+DEFINITION  seqnum=1;seqlen=4639675;seqhdr="NC_000913 # Escherichia coli str. K-12 substr. MG1655, complete
+ genome.";version=Prodigal.v2.60;run_type=Single;model="Ab initio";gc_cont=50.79;transl_table=11;uses_sd=1
+```
+
+Sample GFF3 header:
+```
+##gff-version  3
+# Sequence Data: seqnum=1;seqlen=4639675;seqhdr="NC_000913 # Escherichia coli str. K-12 substr. MG1655, com
+plete genome."
+# Model Data: version=Prodigal.v3.0.0-devel.1.0;run_type=Normal;model="Ab initio";gc_cont=50.79;transl_tabl
+e=11;uses_sd=1
+```
+
+
+```
+     seqnum
+```
+
+In addition to the strand (as specified by the "+/-" tag in GFF, or by the "complement" keyword indicating reverse strand in Genbank formats) and gene boundaries, Prodigal produces a semicolon-delimited string with scoring and statistical information about each gene.
+
 #### Protein Translations
 
 #### Nucleotide Sequences
