@@ -65,7 +65,7 @@ ial=00;start_type=ATG;stop_type=TGA;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_con
 8.70;cscore=322.16;sscore=16.54;rscore=11.24;uscore=1.35;tscore=3.95;
 ```
 
-The GFF3 format requires an "id" in the first field.  Prodigal pulls the first word from the FASTA header and uses that as its id.
+The GFF3 format requires an "id" in the first field.  Prodigal pulls the first word from the FASTA header and uses that as its id.  This id is not guaranteed to be unique (the first word of various headers in the file could be identical), so we recommend the user rely on the "ID" field in the semicolon-delimited string instead.
 
 The fields in the semicolon-delimited string are as follows:
 * **ID**: A unique identifier for each gene, consisting of the ordinal ID of the sequence and an ordinal ID of that gene within the sequence (separated by an underscore).  For example, "4_1023" indicates the 1023rd gene in the 4th sequence in the file.
@@ -89,7 +89,7 @@ The fields in the semicolon-delimited string are as follows:
 
 #### Protein Translations
 
-The protein translation file consists of all the proteins from all the sequences in multiple FASTA format.  The FASTA header begins with a text id consisting of the first word of the FASTA sequence followed by an underscore followed by the ordinal ID of the protein.
+The protein translation file consists of all the proteins from all the sequences in multiple FASTA format.  The FASTA header begins with a text id consisting of the first word of the original FASTA sequence header followed by an underscore followed by the ordinal ID of the protein.  This text id is not guaranteed to be unique (it depends on the FASTA headers supplied by the user), which is why we recommend using the "ID" field in the final semicolon-delimited string instead.
 
 An example header for the 4th protein in the *E. coli* genome with id *NC_000913*:
 ```
