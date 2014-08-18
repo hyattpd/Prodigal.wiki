@@ -20,7 +20,7 @@ The *gene coordinates file* lists the location of each gene as well as some addi
 
 The *gff* parameter produces [Generic Feature Format Version 3](http://www.sequenceontology.org/gff3.shtml) output.  The *sqn* parameter produces a [Sequin Feature Table format](http://www.ncbi.nlm.nih.gov/projects/Sequin/QuickGuide/sequin.htm#FeatureTableFormat), although the user will still have to fill in product information to have a "submission-ready" Sequin file.  The *sco* parameter produces [Simple Coordinate Output](http://tico.gobics.de/ioexamples.jsp), suitable if the user only desires gene coordinates and nothing else.
 
-For each individual sequence in the FASTA input file, Prodigal produces a header containing a semicolon-delimited string with information about that sequence and how it was analyzed.  In Genbank format, this is placed on a "DEFINITION" line.  In GFF3, this information is separated into two comment lines.
+For each individual sequence in the FASTA input file, Prodigal produces a header containing a semicolon-delimited string with information (in the form of *name=value* pairs) about that sequence and how it was analyzed.  In Genbank format, this is placed on a "DEFINITION" line.  In GFF3, this information is separated into two comment lines.
 
 Sample Genbank header:
 ```
@@ -41,14 +41,51 @@ The fields in this header are as follows:
 * **seqnum**: An ordinal ID for this sequence, beginning at 1.
 * **seqlen**: Number of bases in the sequence.
 * **seqhdr**: The entire FASTA header line.
-* **version**: Version of Prodigal uses to analyze this sequence.
+* **version**: Version of Prodigal used to analyze this sequence.
 * **run_type**: "Ab initio" for normal mode, "Anonymous" for anonymous mode.
 * **model** *(Anonymous mode only)*: Information about the preset training file used to analyze the sequence.
 * **gc_cont**: % GC content of the sequence. 
 * **transl_table**: The genetic code used to analyze the sequence.
 * **uses_sd**: Set to 1 if Prodigal used its default RBS finder, 0 if it scanned for other motifs.
 
-In addition to the strand (as specified by the "+/-" tag in GFF, or by the "complement" keyword indicating reverse strand in Genbank formats) and gene boundaries, Prodigal produces a semicolon-delimited string with scoring and statistical information about each gene.
+In addition to the strand (as specified by the "+/-" tag in GFF, or by the "complement" keyword indicating reverse strand in Genbank formats) and gene boundaries, Prodigal produces a semicolon-delimited string of name-value pairs (in the form *name=value*) with scoring and statistical information about each gene.  
+
+In Genbank format, this is placed on a "note" line, as like so:
+```
+     CDS             2655..2882
+                     /note="ID=1_3;partial=00;start_type=ATG;stop_type=TAA;rbs_motif=AGxAGG/AGGxGG;rbs_spac
+er=5-10bp;gc_cont=0.241;conf=100.00;score=44.71;cscore=32.81;sscore=11.90;rscore=9.40;uscore=-1.05;tscore=3
+.55;"
+```
+
+In GFF3 format, the string is placed in the last field, so the gene occupies only one line instead of two, like so:
+```
+NC_000913	Prodigal_v3.0.0-devel.1.0	CDS	337	2799	338.7	+	0	ID=1_2;part
+ial=00;start_type=ATG;stop_type=TGA;rbs_motif=GGAG/GAGG;rbs_spacer=5-10bp;gc_cont=0.531;conf=99.99;score=33
+8.70;cscore=322.16;sscore=16.54;rscore=11.24;uscore=1.35;tscore=3.95;
+```
+
+The GFF3 format requires an "id" in the first field.  Prodigal pulls the first word from the FASTA header and uses that as its id.
+
+The fields in the semicolon-delimited string are as follows:
+* **ID**: A unique identifier for each gene, consisting of the ordinal ID of the sequence and an ordinal ID of that gene within the sequence (separated by an underscore).  For example, "4_1023" indicates the 1023rd gene in the 4th sequence in the file.
+* **partial**: An indicator of if a gene runs off the edge of a sequence or into a gap.  A "0" indicates the gene has a true boundary (a start or a stop), whereas a "1" indicates the gene is "unfinished" at that edge (i.e. a partial gene).  For example, "01" means a gene is partial at the right boundary, "11" indicates both edges are incomplete, and "00" indicates a complete gene with a start and stop codon.
+* **start_type**: The sequence of the start codon (ATG, GTG, or TTG).  If the gene has no start codon, this field will be labeled "Edge".
+* **stop_type**: The sequence of the stop codon (TAA, TGA, TAG).  If the gene has no stop codon, this field will be labeled "Edge".
+* **rbs_motif**: The RBS motif found by Prodigal (e.g. "AGGA" or "GGA", etc.)
+* **rbs_spacer**: The number of bases between the start codon and the observed motif.
+* **gc_cont**: The GC content of the gene sequence.
+* **gc_skew**: The GC skew of the gene sequence.
+* **conf**: A confidence score for this gene, representing the probability that this gene is real, i.e. 78.3% means Prodigal believes that gene is real 78.3% of the time and a false positive 21.7% of the time.
+* **score**: The total score for this gene.
+* **cscore**: The hexamer coding portion of the score, i.e. how much this gene looks like a true protein.
+* **sscore**: A score for the translation initiation site for this gene; it is the sum of the following three fields.
+* **rscore**: A score for the RBS motif of this gene.
+* **uscore**: A score for the 
+* **tscore**: A score for the start codon type (ATG vs. GTG vs. TTG).
+* **mscore**: A score for the remaining signals (stop codon type and leading/lagging strand information).
+ 
+> _**Prodigal 2.x**_: Older versions of Prodigal do not have the *stop_type*, *gc_skew*, or *mscore* fields.  In addition, the *uscore* field referred to a score of only the sequence upstream of the start codon.
 
 #### Protein Translations
 
