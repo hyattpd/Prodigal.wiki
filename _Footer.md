@@ -1,1 +1,1 @@
-* [Home](#Home) * [Introduction](#introduction) * [Installation](#installing-prodigal)
+* [Home](#home) * [Introduction](#introduction) * [Installation](#installing-prodigal)
