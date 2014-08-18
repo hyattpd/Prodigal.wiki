@@ -1,0 +1,8 @@
+* [Home](home)
+* [Introduction](introduction) 
+* [Installation](installation) 
+* [Gene Prediction](gene-prediction-modes) 
+* [By Input Type](advice-by-input-type) 
+* [Output Explained](understanding-the-prodigal-output) 
+* [Next Steps](next-steps) 
+* [References](references)
