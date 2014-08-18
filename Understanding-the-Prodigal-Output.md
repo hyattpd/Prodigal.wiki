@@ -70,8 +70,8 @@ The GFF3 format requires an "id" in the first field.  Prodigal pulls the first w
 The fields in the semicolon-delimited string are as follows:
 * **ID**: A unique identifier for each gene, consisting of the ordinal ID of the sequence and an ordinal ID of that gene within the sequence (separated by an underscore).  For example, "4_1023" indicates the 1023rd gene in the 4th sequence in the file.
 * **partial**: An indicator of if a gene runs off the edge of a sequence or into a gap.  A "0" indicates the gene has a true boundary (a start or a stop), whereas a "1" indicates the gene is "unfinished" at that edge (i.e. a partial gene).  For example, "01" means a gene is partial at the right boundary, "11" indicates both edges are incomplete, and "00" indicates a complete gene with a start and stop codon.
-* **start_type**: The sequence of the start codon (ATG, GTG, or TTG).  If the gene has no start codon, this field will be labeled "Edge".
-* **stop_type**: The sequence of the stop codon (TAA, TGA, TAG).  If the gene has no stop codon, this field will be labeled "Edge".
+* **start_type**: The sequence of the start codon (usually ATG, GTG, or TTG).  If the gene has no start codon, this field will be labeled "Edge".
+* **stop_type**: The sequence of the stop codon (usually TAA, TGA, or TAG).  If the gene has no stop codon, this field will be labeled "Edge".
 * **rbs_motif**: The RBS motif found by Prodigal (e.g. "AGGA" or "GGA", etc.)
 * **rbs_spacer**: The number of bases between the start codon and the observed motif.
 * **gc_cont**: The GC content of the gene sequence.
