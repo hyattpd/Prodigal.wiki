@@ -37,10 +37,16 @@ plete genome."
 e=11;uses_sd=1
 ```
 
-
-```
-     seqnum
-```
+The fields in this header are as follows:
+* **seqnum**: An ordinal ID for this sequence, beginning at 1.
+* **seqlen**: Number of bases in the sequence.
+* **seqhdr**: The entire FASTA header line.
+* **version**: Version of Prodigal uses to analyze this sequence.
+* **run_type**: "Ab initio" for normal mode, "Anonymous" for anonymous mode.
+* **model** *(Anonymous mode only)*: Information about the preset training file used to analyze the sequence.
+* **gc_cont**: % GC content of the sequence. 
+* **transl_table**: The genetic code used to analyze the sequence.
+* **uses_sd**: Set to 1 if Prodigal used its default RBS finder, 0 if it scanned for other motifs.
 
 In addition to the strand (as specified by the "+/-" tag in GFF, or by the "complement" keyword indicating reverse strand in Genbank formats) and gene boundaries, Prodigal produces a semicolon-delimited string with scoring and statistical information about each gene.
 
