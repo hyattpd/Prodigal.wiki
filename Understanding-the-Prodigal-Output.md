@@ -101,7 +101,7 @@ The next three fields in the header, delimited by "#" signs, are the leftmost co
 
 #### Nucleotide Sequences
 
-The nucleotide sequence file produces multiple FASTA output following the same rules and conventions as described in the [Protein Translations](#protein-translations) section.  The only additional point worth nothing is that Prodigal uses the DNA alphabet to produce these sequences, not mRNA (so you will see 'T' in the output and not 'U').
+The nucleotide sequence file produces multiple FASTA output following the same rules and conventions as described in the [Protein Translations](#protein-translations) section.  The only additional point worth noting is that Prodigal uses the DNA alphabet to produce these sequences, not mRNA (so you will see 'T' in the output and not 'U').
 
 #### Starts File
 
