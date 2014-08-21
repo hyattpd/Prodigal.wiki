@@ -53,7 +53,7 @@ If you feel like your draft genome is in too many contigs to get a good result (
 
 If your genome is in low quality draft, and you do not have a high quality closely related genome to train on, you should analyze the sequence in [Anonymous Mode](https://www.github.com/hyattpd/Prodigal/wiki/Gene-Prediction-Modes#anonymous-mode).
 
->**TIP**: You should be careful using the *-c* option with draft genomes in many contigs, as this will prevent Prodigal from predicting partial genes.  Similarly, if you have a single contig with many gaps in it, you should be careful using the *-e* option, as you may also lose many partial genes.
+>**TIP**: You should be careful using the *-c* option with draft genomes in many contigs, as this will prevent Prodigal from predicting partial genes.  Similarly, if you have a single scaffold with many gaps in it, you should be careful using the *-e* option, as you may also lose many partial genes.
 
 #### Metagenomes
 
