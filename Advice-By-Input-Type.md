@@ -35,7 +35,7 @@ You may get better results with the '-p anon' option.
 
 By default, Prodigal's parameters are ideal for scaffolds and/or multiple FASTA with many contigs.  Partial genes are allowed to run into gaps of N's, which means you should get the same results analyzing 1000 contigs in one file, or analyzing one scaffold with the 1000 contigs joined together by runs of N's.  In addition, genes are allowed to run off the edges.  
 
-> **TIP**: You should **never** use the *-c* option with draft genomes.
+> **TIP**: You should **never** use the *-c* option with draft genomes, as this will prevent Prodigal from training on the many partial genes in the sequences.
 
 Prodigal can handle gaps (defined as two or more consecutive codons of completely ambiguous characters) a variety of ways, using the *-e* option:
 
