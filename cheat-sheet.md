@@ -55,7 +55,7 @@ Gene Modeling Parameters
   -t, --training_file:  Specify the training file location.  In
                         train mode, writes the training file.
                         In normal mode, reads the training file.
-  -m:                   (Deprecated) Same as '-e 1'
+  -m:                   (Deprecated) Similar to '-e 1'.
 
 Input/Output Parameters
 
