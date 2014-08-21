@@ -80,7 +80,7 @@ By default, Prodigal tries genetic code 11.  If the average gene length is too l
 ```
 Building training set using genetic code 11...done!
 Checking average training gene length...459.7, too low.
-Trying genetic code 4...still bad, switching back to genetic code 11.
+Trying genetic code 4...still bad, reverting to genetic code 11.
 Redoing genome with genetic code 11...done.
 
 Warning: Average training gene length is low (459.7).
