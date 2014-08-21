@@ -15,9 +15,7 @@ $ prodigal --input_file=sequence.fna --output_file=genes.gff --output_format=gff
 
 You can obtain a complete list of options with the *-h* or *--help* option.
 
-```bash
-$ prodigal -h
-
+```
 Usage:  prodigal [-a protein_file] [-c] [-d mrna_file]
                  [-e gap_mode] [-f out_format] [-g trans_table]
                  [-h] [-i input_file] [-n] [-o output_file]
