@@ -31,10 +31,6 @@ If Prodigal is having trouble building a good training set (due to the sequence 
 ```
 Warning: Average training set contig length is short at 720.10 bases.
 You may get better results with the '-p anon' option.
-
-
-Warning: Training sequence is highly fragmented.
-You may get better results with the '-p anon' option.
 ```
 
 By default, Prodigal's parameters are ideal for scaffolds and/or multiple FASTA with many contigs.  Partial genes are allowed to run into gaps of N's, which means you should get the same results analyzing 1000 contigs in one file, or analyzing one scaffold with the 1000 contigs joined together by runs of N's.  In addition, genes are allowed to run off the edges.  You should **never** use the *-c* option with draft genomes.
