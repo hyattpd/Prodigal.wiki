@@ -37,7 +37,7 @@ $ brew install prodigal
 🍺  /usr/local/Cellar/prodigal/2.6.1: 4 files, 52K, built in 6 seconds
 ```
 
-If you have a prodigal formula from another source, such as *homebrew-science*, you can use that (no guarantees it's up to date), or install explicitly with:
+If you have a prodigal formula from another source, such as *homebrew-science*, you can use that (no guarantees it's up to date), or install explicitly from our tap with:
 
 ```bash
 $ brew install hyattpd/prodigal/prodigal
