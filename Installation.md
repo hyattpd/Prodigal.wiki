@@ -14,10 +14,33 @@ To install using homebrew, first install homebrew.  If already installed, make s
 $ brew update
 ```
 
-Then install the prodigal formula.
+You will then need to tap into the prodigal repository.
+
+```bash
+$ brew tap hyattpd/prodigal
+Cloning into '/usr/local/Library/Taps/hyattpd/homebrew-prodigal'...
+remote: Counting objects: 6, done.
+remote: Compressing objects: 100% (4/4), done.
+remote: Total 6 (delta 0), reused 6 (delta 0)
+Unpacking objects: 100% (6/6), done.
+Checking connectivity... done.
+Tapped 1 formula
+```
+
+Then you can install prodigal using the formula as follows:
 
 ```bash
 $ brew install prodigal
+==> Downloading https://github.com/hyattpd/Prodigal/archive/v2.6.1.tar.gz
+######################################################################## 100.0%
+==> make install
+🍺  /usr/local/Cellar/prodigal/2.6.1: 4 files, 52K, built in 6 seconds
+```
+
+If you have a prodigal formula from another source, such as *homebrew-science*, you can use that (no guarantees it's up to date), or install explicitly with:
+
+```bash
+$ brew install hyattpd/prodigal/prodigal
 ```
 
 ### Installing on Generic Unix
