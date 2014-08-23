@@ -9,7 +9,7 @@ $ prodigal --input_file sequence.fna --output_file genes.gff --output_format gff
 $ prodigal --input_file=sequence.fna --output_file=genes.gff --output_format=gff
 ```
 
-> _**Prodigal 2.x**_: Older versions of Prodigal only support short options, and there must be a space between the option and its parameter.
+> _**Prodigal 2.x**_: Older versions of Prodigal only support short options, and there must be a space between each option and its parameter.
 
 ### Help Output
 
